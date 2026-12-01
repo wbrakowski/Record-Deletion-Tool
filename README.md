@@ -1,7 +1,7 @@
 # Record Deletion Tool for Business Central
 
 ## Overview
-A powerful Business Central AL extension that enables safe bulk deletion of records across multiple tables with built-in relationship validation and comprehensive backup capabilities. Perfect for cleaning up test data, managing demo environments, or performing data maintenance in Business Central.
+A powerful Business Central AL extension that enables safe bulk deletion of records across multiple tables with built-in relationship validation and comprehensive backup capabilities, plus anonymization of personal data in sandboxes. Perfect for cleaning up test data, managing demo environments, or performing data maintenance in Business Central. See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 **⚠️ Important**: For illustration purposes only, without warranty. Use at your own risk. Always test in a non-production environment first.
 
