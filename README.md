@@ -108,10 +108,21 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 ### Anonymizing Records in a Sandbox
 
 1. Open "Record Anonymization Fields" (Tell Me, or the "Anonymization" action on the Record Deletion page)
+
+   ![Anonymization action on the Record Deletion page](images/RecordDeletionAnonymizationAction.png)
+
 2. Click "Suggest Fields" and review the list: add fields, remove fields, change the method or clear the "Anonymize" flag
+
+   ![Record Anonymization Fields after Suggest Fields](images/AnonymizationFields.png)
+
 3. Click "Anonymize Records" and confirm. The run is refused in a production environment
+
+   ![Anonymization actions](images/AnonymizationActions.png)
+
 4. Check the "Log" action: one entry per table with operation Anonymization and the number of changed records
 5. Optional: open "Setup" and switch on "Anonymize on Environment Copy" so that every future copy of this environment to a sandbox is anonymized automatically (the field list is copied together with the data)
+
+   ![Record Anonymization Setup](images/AnonymizationSetup.png)
 
 ### Restoring Deleted Data
 
@@ -138,6 +149,9 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ### Records Overview
 ![Overview Records](images/OverviewRecords.png)
+
+### Record Anonymization Fields
+![Record Anonymization Fields](images/AnonymizationFields.png)
 
 ## Technical Details
 
