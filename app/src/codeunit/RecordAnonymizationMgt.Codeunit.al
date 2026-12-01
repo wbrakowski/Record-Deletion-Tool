@@ -272,6 +272,7 @@ codeunit 50002 "Record Anonymization Mgt."
     internal procedure CheckFieldAllowed(TableID: Integer; FieldNo: Integer; Method: Enum "Anonymization Method")
     var
         Field: Record Field;
+        TableBackupMgt: Codeunit "Table Backup Mgt.";
         RejectionReason: Text;
         FieldNotFoundErr: Label 'Field %1 does not exist in table %2.', Comment = '%1 = Field No., %2 = Table ID';
         FieldNotAllowedErr: Label 'Field %1 of table %2 cannot be anonymized: %3', Comment = '%1 = Field Caption, %2 = Table Name, %3 = reason';
@@ -282,7 +283,7 @@ codeunit 50002 "Record Anonymization Mgt."
             Error(FieldNotFoundErr, FieldNo, TableID);
         RejectionReason := GetFieldRejectionReason(Field, Method);
         if RejectionReason <> '' then
-            Error(FieldNotAllowedErr, Field."Field Caption", Field.TableName, RejectionReason);
+            Error(FieldNotAllowedErr, Field."Field Caption", TableBackupMgt.GetTableCaption(TableID), RejectionReason);
     end;
 
     local procedure GetFieldRejectionReason(Field: Record Field; Method: Enum "Anonymization Method"): Text
@@ -301,11 +302,20 @@ codeunit 50002 "Record Anonymization Mgt."
             exit(ObsoleteFieldTxt);
         if Field.IsPartOfPrimaryKey then
             exit(PrimaryKeyFieldTxt);
-        // Code fields with a relation are keys into another table (e.g. Post Code); a replacement would point nowhere.
-        // Text fields with a relation (City, Sell-to Customer Name) are lookup helpers only and may be replaced.
-        if (Field.Type = Field.Type::Code) and (Field.RelationTableNo <> 0) and (Method <> Method::Blank) then
+        if IsRelationCodeFieldWithReplacement(Field, Method) then
             exit(RelationFieldTxt);
         exit('');
+    end;
+
+    // Code fields with a relation are keys into another table (e.g. Post Code); a replacement would point nowhere.
+    // Text fields with a relation (City, Sell-to Customer Name) are lookup helpers only and may be replaced.
+    local procedure IsRelationCodeFieldWithReplacement(Field: Record Field; Method: Enum "Anonymization Method"): Boolean
+    begin
+        if Field.Type <> Field.Type::Code then
+            exit(false);
+        if Field.RelationTableNo = 0 then
+            exit(false);
+        exit(Method <> Method::Blank);
     end;
 
     local procedure CollectFlaggedFields(CompanyNameToUse: Text; var TempRecordAnonymizationField: Record "Record Anonymization Field" temporary)
