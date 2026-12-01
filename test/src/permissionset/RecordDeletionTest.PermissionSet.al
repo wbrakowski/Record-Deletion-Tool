@@ -11,5 +11,6 @@ permissionset 60000 "Record Deletion Test"
         table "Test PK Target" = X,
         tabledata "Test PK Target" = RIMD,
         codeunit "RecordDeletionMgt Test" = X,
+        codeunit "RecordAnonymizationMgt Test" = X,
         codeunit "TableBackupMgt Test" = X;
 }

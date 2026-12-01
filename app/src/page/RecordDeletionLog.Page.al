@@ -1,7 +1,7 @@
 namespace RecordDeletionTool;
 
 /// <summary>
-/// List page showing which tables had records deleted by the Record Deletion Tool.
+/// List page showing which tables had records deleted or anonymized by the Record Deletion Tool.
 /// </summary>
 page 50005 "Record Deletion Log"
 {
@@ -23,6 +23,9 @@ page 50005 "Record Deletion Log"
             repeater(General)
             {
                 field("Entry No."; Rec."Entry No.")
+                {
+                }
+                field(Operation; Rec.Operation)
                 {
                 }
                 field("Deletion Date Time"; Rec."Deletion Date Time")
