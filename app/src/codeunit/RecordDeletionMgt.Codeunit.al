@@ -674,7 +674,8 @@ codeunit 50000 "Record Deletion Mgt."
         exit(ConfirmManagement.GetResponseOrDefault(StrSubstNo(TablesContainUnsupportedFieldsQst, AffectedTablesText), true));
     end;
 
-    local procedure AddToAffectedTablesText(AffectedTablesText: Text; TableID: Integer; TableCaption: Text): Text
+    // internal (not local) so the anonymization builds its table lists the same way
+    internal procedure AddToAffectedTablesText(AffectedTablesText: Text; TableID: Integer; TableCaption: Text): Text
     var
         TableEntryLbl: Label '%1 %2', Comment = '%1 = Table ID, %2 = Table Caption';
     begin
@@ -709,7 +710,7 @@ codeunit 50000 "Record Deletion Mgt."
                 NoOfRecords := RecordRef.Count();
                 RecordRef.DeleteAll(RunTrigger);
                 RecordRef.Close();
-                InsertDeletionLog(RecordDeletion."Table ID", NoOfRecords, RunTrigger);
+                InsertDeletionLog(RecordDeletion."Table ID", NoOfRecords, RunTrigger, Enum::"Record Deletion Log Operation"::Deletion, CompanyName());
                 RecordDeletionRelError.SetRange("Table ID", RecordDeletion."Table ID");
                 RecordDeletionRelError.DeleteAll(true);
             until RecordDeletion.Next() = 0;
@@ -717,17 +718,22 @@ codeunit 50000 "Record Deletion Mgt."
         UpdateDialog.Close();
     end;
 
-    local procedure InsertDeletionLog(TableID: Integer; NoOfRecords: Integer; RunTrigger: Boolean)
+    // internal (not local) so the anonymization writes to the same log; CompanyNameToUse differs from the current
+    // company only when the run is triggered by an environment copy
+    internal procedure InsertDeletionLog(TableID: Integer; NoOfRecords: Integer; RunTrigger: Boolean; Operation: Enum "Record Deletion Log Operation"; CompanyNameToUse: Text)
     var
         RecordDeletionLog: Record "Record Deletion Log";
     begin
         if NoOfRecords = 0 then
             exit;
 
+        RecordDeletionLog.ChangeCompany(CompanyNameToUse);
         RecordDeletionLog.Init();
         RecordDeletionLog."Table ID" := TableID;
         RecordDeletionLog."No. of Records" := NoOfRecords;
         RecordDeletionLog."Run Trigger" := RunTrigger;
+        RecordDeletionLog.Operation := Operation;
+        RecordDeletionLog."Company Name" := CopyStr(CompanyNameToUse, 1, MaxStrLen(RecordDeletionLog."Company Name"));
         RecordDeletionLog.Insert(true);
     end;
 
@@ -737,10 +743,11 @@ codeunit 50000 "Record Deletion Mgt."
         CheckFlaggedTablesAreDeletable();
     end;
 
-    local procedure CheckNotProductionEnvironment()
+    // internal (not local) so the anonymization shares the same guard
+    internal procedure CheckNotProductionEnvironment()
     var
         EnvironmentInformation: Codeunit "Environment Information";
-        ProductionEnvironmentErr: Label 'Records cannot be deleted in a production environment. Use a sandbox environment instead.';
+        ProductionEnvironmentErr: Label 'Records cannot be deleted or anonymized in a production environment. Use a sandbox environment instead.';
     begin
         // Only SaaS exposes the environment type; on-premises installations cannot be told apart.
         if not EnvironmentInformation.IsSaaS() then
@@ -771,8 +778,10 @@ codeunit 50000 "Record Deletion Mgt."
     // internal (not local) so the test app can verify the protection list directly
     internal procedure IsTableProtected(TableID: Integer): Boolean
     begin
-        // Deleting the tool's own tables would destroy the selection, the relation errors, the log and every backup.
-        if TableID in [Database::"Record Deletion", Database::"Record Deletion Log", Database::"Record Deletion Rel. Error", Database::"Table Backup"] then
+        // Deleting the tool's own tables would destroy the selection, the relation errors, the log, every backup and the anonymization setup.
+        if TableID in [Database::"Record Deletion", Database::"Record Deletion Log", Database::"Record Deletion Rel. Error", Database::"Table Backup",
+                       Database::"Record Anonymization Field", Database::"Record Anonymization Setup"]
+        then
             exit(true);
         exit(TableID >= SystemTableIdStart());
     end;
@@ -833,7 +842,8 @@ codeunit 50000 "Record Deletion Mgt."
         RecordRef.Close();
     end;
 
-    local procedure IsNormalTable(TableID: Integer): Boolean
+    // internal (not local) so the anonymization applies the same table type rule
+    internal procedure IsNormalTable(TableID: Integer): Boolean
     var
         TableMetadata: Record "Table Metadata";
     begin

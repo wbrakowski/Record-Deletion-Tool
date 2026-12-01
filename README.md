@@ -23,7 +23,7 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ### 🛡️ Built-in Safeguards
 - **Production lock**: deletion is refused in a Business Central online **production** environment (sandboxes and on-premises installations are not blocked)
-- **Protected tables**: the tool's own tables (Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup) and system tables are never offered, suggested or deleted. If one of them is flagged anyway, the deletion stops before anything is touched
+- **Protected tables**: the tool's own tables (Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup, Record Anonymization Field, Record Anonymization Setup) and system tables are never offered, suggested or deleted. If one of them is flagged anyway, the deletion stops before anything is touched
 
 ### 💾 Comprehensive Backup System
 - **Automatic backup prompts** before deletion operations; the backups are saved before the deletion starts, so they are kept even if the deletion fails
@@ -49,6 +49,16 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
   - CRM & Marketing
   - Intercompany & Approvals
 - Option to suggest unlicensed partner or custom tables
+
+### 🕵️ Record Anonymization
+- Replaces personal data (names, addresses, e-mail addresses, phone numbers, bank data) in a sandbox that was copied from production
+- **Same original, same replacement**: within one run, equal values get the same replacement in every table ("Adatum Corporation" becomes e.g. `ANON-7F3A91C2` in the customer and in all posted invoices). The replacement is derived from a hash over a secret per-run value and the original, so it cannot be traced back, and a second run produces different replacements
+- **Four methods**: Replacement Text (`ANON-` plus hash, cut to the field length), Blank, E-Mail (hash + `@example.com`, a domain reserved for examples), Digits (same length, digits only)
+- **Suggest Fields** flags the name, address, contact, e-mail, phone and bank fields of customers, vendors, contacts, employees, customer/vendor bank accounts, ship-to and order addresses and of open, archived and posted sales and purchase documents
+- **Field rules**: only Text and Code fields, no FlowFields, no obsolete fields, no primary key fields; Code fields with a table relation (e.g. Post Code) can only be blanked
+- Blank values stay blank, triggers are not run, every table is logged in the "Record Deletion Log" with operation **Anonymization**
+- **Automatic run after an environment copy** (optional): switch on "Anonymize on Environment Copy" in the "Record Anonymization Setup". When the environment is then copied to a sandbox, the flagged fields are anonymized in the new sandbox without user interaction (Business Central raises `OnClearCompanyConfig` of codeunit "Environment Cleanup" in the copy; a copy to a production environment is never anonymized)
+- The same production lock and protected-table rules as for the deletion apply. No backup is taken before the run (it would contain the original data); if older backups of an affected table exist, a confirmation reminds you that they still hold the original values. If the change log is active for an affected table, a message after the run reminds you to delete the "Change Log Entry" table
 
 ## Installation
 
@@ -95,6 +105,25 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
    - Confirm the deletion operation
    - Click "Deletion Log" afterwards to see which tables had how many records deleted
 
+### Anonymizing Records in a Sandbox
+
+1. Open "Record Anonymization Fields" (Tell Me, or the "Anonymization" action on the Record Deletion page)
+
+   ![Anonymization action on the Record Deletion page](images/RecordDeletionAnonymizationAction.png)
+
+2. Click "Suggest Fields" and review the list: add fields, remove fields, change the method or clear the "Anonymize" flag
+
+   ![Record Anonymization Fields after Suggest Fields](images/AnonymizationFields.png)
+
+3. Click "Anonymize Records" and confirm. The run is refused in a production environment
+
+   ![Anonymization actions](images/AnonymizationActions.png)
+
+4. Check the "Log" action: one entry per table with operation Anonymization and the number of changed records
+5. Optional: open "Setup" and switch on "Anonymize on Environment Copy" so that every future copy of this environment to a sandbox is anonymized automatically (the field list is copied together with the data)
+
+   ![Record Anonymization Setup](images/AnonymizationSetup.png)
+
 ### Restoring Deleted Data
 
 1. Search "Table Backup List" in Tell Me
@@ -121,6 +150,9 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 ### Records Overview
 ![Overview Records](images/OverviewRecords.png)
 
+### Record Anonymization Fields
+![Record Anonymization Fields](images/AnonymizationFields.png)
+
 ## Technical Details
 
 - **Platform**: Business Central v29.0+
@@ -131,10 +163,10 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ### Components
 
-- **Tables**: Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup
-- **Pages**: Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup List, Table Backup Card, Create Table Backup
-- **Codeunits**: Record Deletion Mgt., Table Backup Mgt.
-- **Enums**: Backup Type, Backup Operation Type
+- **Tables**: Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup, Record Anonymization Field, Record Anonymization Setup
+- **Pages**: Record Deletion, Record Deletion Log, Record Deletion Rel. Error, Table Backup List, Table Backup Card, Create Table Backup, Record Anonymization Fields, Record Anonymization Setup
+- **Codeunits**: Record Deletion Mgt., Table Backup Mgt., Record Anonymization Mgt., Environment Copy Anonymization
+- **Enums**: Backup Type, Backup Operation Type, Anonymization Method, Record Deletion Log Operation
 - **Permission Set**: Record Deletion (assignable)
 
 ## Development & Testing
@@ -142,7 +174,7 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 The repository is split into two sibling AL projects:
 
 - **`app/`**: the main extension described above (id range 50000-50099).
-- **`test/`**: a separate AL test app (id range 60000-60049) with an automated test suite built on the AL Test Toolkit (`Library Assert`), covering backup creation/restore (all backup types and field types), the deletion log and the deletion/relation-check logic.
+- **`test/`**: a separate AL test app (id range 60000-60049) with an automated test suite built on the AL Test Toolkit (`Library Assert`), covering backup creation/restore (all backup types and field types), the deletion log, the deletion/relation-check logic and the anonymization (replacement rules, field validation, log, environment copy switch).
 
 To work on this repo:
 
@@ -206,6 +238,7 @@ http://www.olofsimren.com/record-deletion-tool-for-dynamics-nav-2015/
 - Enhanced user experience with progress dialogs
 - Extensive table coverage across all BC functional areas
 - Automated test suite (separate `test/` AL app) covering backup/restore and deletion logic
+- Record anonymization for sandboxes (manual run and automatic run after an environment copy)
 
 ## License
 

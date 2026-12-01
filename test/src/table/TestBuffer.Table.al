@@ -101,6 +101,21 @@ table 60000 "Test Buffer"
             TableRelation = "Table Metadata".ID;
             ToolTip = 'Specifies a table ID with a relation to a system table, used to test that relations to system tables are not checked.';
         }
+        field(18; "E-Mail"; Text[80])
+        {
+            Caption = 'E-Mail';
+            ToolTip = 'Specifies an e-mail address, used to test the E-Mail anonymization method.';
+        }
+        field(19; "Phone No."; Text[30])
+        {
+            Caption = 'Phone No.';
+            ToolTip = 'Specifies a phone number, used to test the Digits anonymization method.';
+        }
+        field(20; "Short Code"; Code[10])
+        {
+            Caption = 'Short Code';
+            ToolTip = 'Specifies a short code, used to test that a replacement never exceeds the field length.';
+        }
     }
 
     keys

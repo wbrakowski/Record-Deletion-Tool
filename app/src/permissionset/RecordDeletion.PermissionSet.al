@@ -9,6 +9,10 @@ permissionset 50000 "Record Deletion"
     Caption = 'Record Deletion', Locked = true;
 
     Permissions =
+        table "Record Anonymization Field" = X,
+        tabledata "Record Anonymization Field" = RIMD,
+        table "Record Anonymization Setup" = X,
+        tabledata "Record Anonymization Setup" = RIMD,
         table "Record Deletion" = X,
         tabledata "Record Deletion" = RIMD,
         table "Record Deletion Log" = X,
@@ -17,9 +21,13 @@ permissionset 50000 "Record Deletion"
         tabledata "Record Deletion Rel. Error" = RIMD,
         table "Table Backup" = X,
         tabledata "Table Backup" = RIMD,
+        codeunit "Environment Copy Anonymization" = X,
+        codeunit "Record Anonymization Mgt." = X,
         codeunit "Record Deletion Mgt." = X,
         codeunit "Table Backup Mgt." = X,
         page "Create Table Backup" = X,
+        page "Record Anonymization Fields" = X,
+        page "Record Anonymization Setup" = X,
         page "Record Deletion" = X,
         page "Record Deletion Log" = X,
         page "Record Deletion Rel. Error" = X,
