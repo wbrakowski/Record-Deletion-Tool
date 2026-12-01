@@ -138,12 +138,21 @@ page 50000 "Record Deletion"
             {
                 Caption = 'Deletion Log';
                 Image = Log;
-                ToolTip = 'Opens the log of the tables whose records were deleted with this tool.';
+                ToolTip = 'Opens the log of the tables whose records were deleted or anonymized with this tool.';
 
                 trigger OnAction()
                 begin
                     Page.Run(Page::"Record Deletion Log");
                 end;
+            }
+            action(Anonymization)
+            {
+                AboutText = 'Replace names, addresses, e-mail addresses, phone numbers and bank data in a sandbox with anonymous values.';
+                AboutTitle = 'Anonymize Records';
+                Caption = 'Anonymization';
+                Image = Lock;
+                RunObject = page "Record Anonymization Fields";
+                ToolTip = 'Opens the list of fields to anonymize, where you can also start the anonymization run.';
             }
         }
         area(Promoted)
@@ -195,6 +204,14 @@ page 50000 "Record Deletion"
                 {
                 }
                 actionref(DeletionLog_Promoted; DeletionLog)
+                {
+                }
+            }
+            group(Category_Anonymization)
+            {
+                Caption = 'Anonymization';
+
+                actionref(Anonymization_Promoted; Anonymization)
                 {
                 }
             }

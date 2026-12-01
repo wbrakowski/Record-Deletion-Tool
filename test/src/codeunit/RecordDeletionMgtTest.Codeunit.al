@@ -408,6 +408,8 @@ codeunit 60001 "RecordDeletionMgt Test"
         Assert.IsTrue(RecordDeletionMgt.IsTableProtected(Database::"Record Deletion Rel. Error"), 'Record Deletion Rel. Error should be protected.');
         Assert.IsTrue(RecordDeletionMgt.IsTableProtected(Database::"Record Deletion Log"), 'Record Deletion Log should be protected.');
         Assert.IsTrue(RecordDeletionMgt.IsTableProtected(Database::"Table Backup"), 'Table Backup should be protected.');
+        Assert.IsTrue(RecordDeletionMgt.IsTableProtected(Database::"Record Anonymization Field"), 'Record Anonymization Field should be protected.');
+        Assert.IsTrue(RecordDeletionMgt.IsTableProtected(Database::"Record Anonymization Setup"), 'Record Anonymization Setup should be protected.');
         Assert.IsTrue(RecordDeletionMgt.IsTableProtected(2000000000), 'System tables should be protected.');
     end;
 
