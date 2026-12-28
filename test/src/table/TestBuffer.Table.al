@@ -116,6 +116,35 @@ table 60000 "Test Buffer"
             Caption = 'Short Code';
             ToolTip = 'Specifies a short code, used to test that a replacement never exceeds the field length.';
         }
+        field(21; "Duration Value"; Duration)
+        {
+            Caption = 'Duration Value';
+            ToolTip = 'Specifies a duration value used for round-trip testing.';
+        }
+        field(22; "Date Formula Value"; DateFormula)
+        {
+            Caption = 'Date Formula Value';
+            ToolTip = 'Specifies a date formula value used for round-trip testing.';
+        }
+#pragma warning disable LC0088
+        field(23; "Option Value"; Option)
+        {
+            Caption = 'Option Value';
+            OptionCaption = ' ,First,Second';
+            OptionMembers = " ",First,Second;
+            ToolTip = 'Specifies an option value used for round-trip testing.';
+        }
+#pragma warning restore LC0088
+        field(24; "Closing Date Value"; Date)
+        {
+            Caption = 'Closing Date Value';
+            ToolTip = 'Specifies a closing date value used for round-trip testing.';
+        }
+        field(25; "Big Integer Value"; BigInteger)
+        {
+            Caption = 'Big Integer Value';
+            ToolTip = 'Specifies a value outside the 32-bit integer range for backup tests.';
+        }
     }
 
     keys

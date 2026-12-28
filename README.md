@@ -33,7 +33,7 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 - **One-click restore** to recover deleted data
 - **Export/Import** backup files for archival or transfer
 - **Backup metadata** tracking (user, date/time, operation type)
-- **Note**: Only a fixed set of field types can be backed up (numbers, text, dates/times, GUID, options/enums). Fields with other types (BLOB, Media, MediaSet, RecordID, etc.) are skipped and cannot be restored. A confirmation is shown before backing up an affected table - once per table when creating a single backup, and once for the whole batch (listing all affected tables) when backing up multiple tables before a bulk deletion
+- **Note**: Only a fixed set of field types can be backed up (numbers, text, dates/times, GUID, options/enums, durations and date formulas). Fields with other types (BLOB, Media, MediaSet, RecordID, etc.) are skipped and cannot be restored. A confirmation is shown before backing up an affected table - once per table when creating a single backup, and once for the whole batch (listing all affected tables) when backing up multiple tables before a bulk deletion
 
 ### 🎯 Smart Table Suggestions
 - Pre-configured suggestions for common deletion scenarios
@@ -130,7 +130,15 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 2. Find the backup you want to restore (use filters if needed)
 3. Click "Restore Backup"
 4. Confirm the restoration
-5. Records will be re-inserted into the original table
+5. Review the result. Existing records stay unchanged. Duplicate keys and failed inserts count as failures.
+
+#### Backup compatibility
+
+The tool checks the JSON structure, key fields and text lengths before inserting records. Version 2 also checks table ID, record count, field names and field conversions. These checks do not run insert triggers or predict duplicate keys.
+
+New files contain `formatVersion`, `tableId`, `records` and `recordCount`. Upgrade older installations before importing a version 2 file. Older JSON arrays remain readable. Check the target table yourself for these files because they contain no table ID.
+
+For ambiguous legacy values such as `1.234`, choose the decimal separator used when creating the backup. A decimal point means 1.234, a decimal comma means 1234. This choice applies to the whole restore. Cancel if unsure. Unattended restores stop on ambiguity. For other regional values and option captions use the original session region and language. A conversion failure in a legacy record now counts as a failed record instead of silently inserting a default value.
 
 ### Managing Backups
 

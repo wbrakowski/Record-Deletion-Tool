@@ -210,7 +210,7 @@ User Action → InsertUpdateTables() → Populates Record Deletion table (skips 
 - **AL test pitfall**: a bare `asserterror SomeCall();` only proves *some* error occurred, not the *expected* one — a regression that throws a different error (e.g. a permission error instead of the intended validation error) would still pass. Always follow `asserterror` with `Assert.ExpectedError('<exact error text>');` (or `ExpectedErrorCode`) to pin down which error was expected.
 - Pattern for new tests: create isolated test data (prefer `Test Buffer` over real business tables), exercise the public/internal procedure, assert on the result, clean up inserted records (and any `Record Deletion`/`Record Deletion Rel. Error`/`Table Backup` rows created) at the end of the test.
 - Run tests from VS Code using the AL Test Tool (Test Explorer) or `Ctrl+Shift+P` → `AL: Run Test`/`AL: Run All Tests` after publishing the test app to the sandbox in `test/.vscode/launch.json`. `AL: Run All Tests with Coverage` additionally reports which lines of the main app were exercised, at the cost of a slower run.
-- **Running the tests with `Run-TestsInBcContainer` (BcContainerHelper)** executes them through the web client, so `GuiAllowed()` is `true` and every `ConfirmManagement.GetResponseOrDefault`/`Message` in the code under test fails with "Unhandled UI". 18 backup tests (those calling `CreateBackup(..., true)` or `RestoreFromJSON`) fail there for this reason only; they pass in the VS Code AL Test Tool. The anonymization and deletion tests have no dialogs and pass in both runners. If the container also hosts other apps in 60000-60049, build the test app from a copy with shifted object IDs (`C:\Users\walde\Documents\rdt-container\publish-and-test.ps1` does +20000); never change the IDs in the repo.
+- **Running the tests with `Run-TestsInBcContainer` (BcContainerHelper)** uses the web client. Keep the confirmation, message and decimal separator handlers in the test app to handle interactive prompts. Run in English against an isolated demo database. If the container also hosts other apps in 60000-60049, build the test app from a copy with shifted object IDs (`C:\Users\walde\Documents\rdt-container\publish-and-test.ps1` does +20000); never change the IDs in the repo.
 
 ### Debugging RecordRef Operations
 - Enable SQL Information Debugger in launch.json (`enableSqlInformationDebugger: true`)
@@ -222,9 +222,9 @@ User Action → InsertUpdateTables() → Populates Record Deletion table (skips 
 ### JSON Serialization (TableBackupMgt)
 - Only Normal class fields, skip BLOB fields and Obsolete fields
 - Text/Code values are written verbatim; every other supported type is written culture-invariant with `Format(Value, 0, 9)` (decimal with dot and no group separators, date as `yyyy-MM-dd`, DateTime as UTC, option/enum as ordinal) so a backup created under one regional setting restores under another
-- Restore uses type-specific `Evaluate(Var, Text, 9)` first and falls back to plain `Evaluate(Var, Text)` for legacy backups written before invariant serialization (known limitation: a legacy decimal like `"1.234"` meaning 1234 in a dot-grouping locale is valid Format 9 and is read as 1.234)
+- ReadBackup accepts version 2 and legacy arrays. CheckRows validates the document before import or insertion. Preserve per-record failures for legacy conversions, option captions, the C prefix for closing dates and the explicit decimal separator choice for ambiguous values.
 - Progress dialogs update every 100 records (mod 100 check)
-- The JSON array is streamed record by record into the BLOB `OutStream` (`WriteRecordsAsJSON`), never built as one `JsonArray`/`Text` in memory; the output equals `JsonArray.WriteTo()`. `Backup Size (KB)` is derived from the characters written (not bytes). Restore still reads the whole text via `ReadText`.
+- WriteRecordsAsJSON streams formatVersion, tableId, records and the actual recordCount. Import and restore parse the entire stream, including multiline JSON.
 
 ### Table Suggestion Organization
 11 functional area procedures in RecordDeletionMgt:

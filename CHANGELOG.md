@@ -2,6 +2,13 @@
 
 All notable changes to the Record Deletion Tool are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Validate version 2 JSON backups before import and restore. Keep legacy arrays readable and prompt for ambiguous decimal separators. Multi-line imports, large integers, durations, date formulas, closing dates and legacy option captions are supported.
+- Handle backup confirmations and messages in automated tests. Keep the original table and object IDs.
+
 ## [1.1.0.0] - 2026-12-01
 
 ### Added
