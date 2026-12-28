@@ -197,7 +197,15 @@ codeunit 60001 "RecordDeletionMgt Test"
         DeleteRecordDeletionEntry(Database::"Test Buffer");
     end;
 
+    [ConfirmHandler]
+    procedure ConfirmBackupWarning(Question: Text[1024]; var Reply: Boolean)
+    begin
+        Assert.IsTrue(Question.Contains('cannot be backed up'), 'Unexpected confirmation: ' + Question);
+        Reply := true;
+    end;
+
     [Test]
+    [HandlerFunctions('ConfirmBackupWarning')]
     procedure CreateBackupsForDeletionCreatesBackupForFlaggedTable()
     var
         TestBuffer: Record "Test Buffer";
@@ -224,7 +232,7 @@ codeunit 60001 "RecordDeletionMgt Test"
         BackupCountBefore := TableBackup.Count();
 
         // [WHEN] Backups are created for all flagged tables
-        Assert.IsTrue(RecordDeletionMgt.CreateBackupsForDeletion(false), 'Backup creation should not be aborted (no unsupported field types involved).');
+        Assert.IsTrue(RecordDeletionMgt.CreateBackupsForDeletion(false), 'The backup should be created after confirmation.');
 
         // [THEN] Exactly one new backup was created for the flagged table
         TableBackup.SetRange("Table ID", Database::"Test Buffer");
