@@ -66,6 +66,16 @@ table 50008 "Deletion Preview Buffer"
             Caption = 'Warning';
             ToolTip = 'Specifies whether scope, permissions or backup risks need review.';
         }
+        field(12; "Dependency Count"; Integer)
+        {
+            Caption = 'Dependencies';
+            ToolTip = 'Specifies the number of fields that can reference this table. Choose the count for details.';
+        }
+        field(13; "Review Dependencies"; Boolean)
+        {
+            Caption = 'Review Dependencies';
+            ToolTip = 'Specifies whether a direct dependency needs review.';
+        }
     }
 
     keys

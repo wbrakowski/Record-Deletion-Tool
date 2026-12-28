@@ -171,6 +171,106 @@ codeunit 60011 "Deletion Preview Test"
         RestoreSelection();
     end;
 
+    [Test]
+    procedure DirectDependenciesRespectSelectionAndRefresh()
+    var
+        TempDetails: Record "Deletion Dependency Buffer" temporary;
+        Data: Record "Test Buffer";
+        Dependencies: Codeunit "Deletion Dependency Mgt.";
+    begin
+        TempBuffer.Reset();
+        TempBuffer.DeleteAll(false);
+        TempBuffer.Init();
+        TempBuffer."Table ID" := Database::"Test PK Target";
+        TempBuffer.Insert(false);
+        Assert.IsTrue(Data.IsEmpty(), 'Use an empty test buffer.');
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.IsTrue(TempDetails.Get(Database::"Test PK Target", Database::"Test Buffer", 16), 'Missing inbound field.');
+        Assert.IsFalse(TempDetails.Attention, 'An empty source has no visible rows.');
+        Assert.AreEqual(1, TempDetails.Count(), 'Unexpected inbound fields.');
+
+        Data."No." := 'DEPENDENCY';
+        Data.Insert(true);
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.IsTrue(TempBuffer.Get(Database::"Test PK Target"), 'Missing target.');
+        Assert.AreEqual(1, TempBuffer."Dependency Count", 'Refresh should not duplicate fields.');
+        Assert.IsTrue(TempBuffer."Review Dependencies", 'Nonempty unmarked sources need review.');
+
+        TempBuffer.Init();
+        TempBuffer."Table ID" := Database::"Test Buffer";
+        TempBuffer.Insert(false);
+        TempBuffer.SetRange("Table ID", Database::"Test PK Target");
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.AreEqual(1, TempBuffer.Count(), 'The input view must be preserved.');
+        Assert.IsTrue(TempDetails.Get(Database::"Test PK Target", Database::"Test Buffer", 16), 'Missing selected source.');
+        Assert.IsFalse(TempDetails.Attention, 'Marked source outside the filter should be recognized.');
+        Assert.IsTrue(TempBuffer.Get(Database::"Test PK Target"), 'Missing target after refresh.');
+        Assert.IsFalse(TempBuffer."Review Dependencies", 'Refresh should clear old warnings.');
+        TempBuffer."All Companies" := true;
+        TempBuffer.Modify(false);
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.IsTrue(TempDetails.Get(Database::"Test PK Target", Database::"Test Buffer", 16), 'Missing shared target.');
+        Assert.IsTrue(TempDetails.Attention, 'Shared targets require cross-company review.');
+        Assert.IsTrue(TempDetails.Status.Contains(Format(Enum::"Dependency State"::Selected)), 'Shared scope must preserve the selected state.');
+        Data.Delete(true);
+        TempBuffer.Reset();
+        TempBuffer.DeleteAll(false);
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.IsTrue(TempDetails.IsEmpty(), 'No selection must clear stale details.');
+    end;
+
+    [Test]
+    [HandlerFunctions('DependenciesHandler')]
+    procedure AnalyzeAndOpenDirectDependencies()
+    var
+        PreviewPage: TestPage "Deletion Preview";
+    begin
+        GuardSelection();
+        MarkTable(Database::"Test PK Target");
+        PreviewPage.OpenView();
+        Assert.IsFalse(PreviewPage.ViewDependencies.Enabled(), 'Run the analysis first.');
+        PreviewPage.AnalyzeDependencies.Invoke();
+        PreviewPage."Dependency Count".AssertEquals(1);
+        PreviewPage.RefreshPreview.Invoke();
+        PreviewPage."Dependency Count".AssertEquals(1);
+        PreviewPage.ViewDependencies.Invoke();
+        PreviewPage.Close();
+        RestoreSelection();
+    end;
+
+    [ModalPageHandler]
+    procedure DependenciesHandler(var Details: TestPage "Deletion Dependencies")
+    begin
+        Assert.IsTrue(Details.First(), 'Dependency list is empty.');
+        Details."Source ID".AssertEquals(Database::"Test Buffer");
+        Details."Source Field".AssertEquals('Related Special PK No.');
+        Assert.IsFalse(Details.Next(), 'Unexpected additional field.');
+    end;
+
+    [Test]
+    procedure SelfReferencesAndBlockedSourcesRemainVisible()
+    var
+        TempDetails: Record "Deletion Dependency Buffer" temporary;
+        Dependencies: Codeunit "Deletion Dependency Mgt.";
+    begin
+        TempBuffer.Reset();
+        TempBuffer.DeleteAll(false);
+        TempBuffer.Init();
+        TempBuffer."Table ID" := Database::"Test Buffer";
+        TempBuffer.Blocked := true;
+        TempBuffer.Insert(false);
+        TempBuffer.Init();
+        TempBuffer."Table ID" := Database::"Test PK Target";
+        TempBuffer.Insert(false);
+
+        Dependencies.Analyze(TempBuffer, TempDetails);
+        Assert.IsTrue(TempDetails.Get(Database::"Test PK Target", Database::"Test Buffer", 16), 'Missing reference from a blocked table.');
+        Assert.IsTrue(TempDetails.Attention, 'A blocked source cannot be treated as covered.');
+        TempDetails.SetRange("Target ID", Database::"Test Buffer");
+        TempDetails.SetRange("Source ID", Database::"Test Buffer");
+        Assert.AreEqual(3, TempDetails.Count(), 'Expected explicit, implicit and GUID self-references.');
+    end;
+
     local procedure RestoreSelection()
     var
         Selection: Record "Record Deletion";
