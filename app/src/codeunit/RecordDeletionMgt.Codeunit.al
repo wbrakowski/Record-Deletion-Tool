@@ -806,7 +806,7 @@ codeunit 50000 "Record Deletion Mgt."
     begin
         // Deleting the tool's own tables would destroy the selection, the relation errors, the log, every backup and the anonymization setup.
         if TableID in [Database::"Record Deletion", Database::"Record Deletion Log", Database::"Record Deletion Rel. Error", Database::"Table Backup",
-                       Database::"Record Anonymization Field", Database::"Record Anonymization Setup", Database::"Deletion Profile", Database::"Deletion Profile Line", Database::"Deletion Preview Buffer"]
+                       Database::"Record Anonymization Field", Database::"Record Anonymization Setup", Database::"Deletion Profile", Database::"Deletion Profile Line", Database::"Deletion Preview Buffer", Database::"Deletion Dependency Buffer", Database::"Dependency Match"]
         then
             exit(true);
         exit(TableID >= SystemTableIdStart());

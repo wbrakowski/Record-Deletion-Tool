@@ -2085,164 +2085,375 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action PreviewDeletion - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Deletion Dependency</source><target>Dependencia de eliminación</target>
+          <source>Deletion Dependency</source>
+          <target>Dependencia de eliminación</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 1351826026 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the need for further review.</source><target>Indica si se requiere una revisión adicional.</target>
+          <source>Specifies the need for further review.</source>
+          <target>Indica si se requiere una revisión adicional.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Attention - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 1351826026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention</source><target>Revisar</target>
+          <source>Attention</source>
+          <target>Revisar</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Attention - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 3531868071 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of the referencing field.</source><target>Especifica el número del campo de referencia.</target>
+          <source>Specifies the number of the referencing field.</source>
+          <target>Especifica el número del campo de referencia.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Field No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 3531868071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Field No.</source><target>N.º de campo</target>
+          <source>Field No.</source>
+          <target>N.º de campo</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Field No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 3522017297 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the field that can reference the marked table.</source><target>Especifica el campo que puede hacer referencia a la tabla marcada.</target>
+          <source>Specifies the field that can reference the marked table.</source>
+          <target>Especifica el campo que puede hacer referencia a la tabla marcada.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source Field - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 3522017297 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Source Field</source><target>Campo de origen</target>
+          <source>Source Field</source>
+          <target>Campo de origen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source Field - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 345314420 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the ID of the referencing table.</source><target>Especifica el identificador de la tabla de origen.</target>
+          <source>Specifies the ID of the referencing table.</source>
+          <target>Especifica el identificador de la tabla de origen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source ID - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 345314420 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Source ID</source><target>Id. de origen</target>
+          <source>Source ID</source>
+          <target>Id. de origen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source ID - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 646284093 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the table containing the reference.</source><target>Especifica la tabla que contiene la referencia.</target>
+          <source>Specifies the table containing the reference.</source>
+          <target>Especifica la tabla que contiene la referencia.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source Table - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 646284093 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Source Table</source><target>Tabla de origen</target>
+          <source>Source Table</source>
+          <target>Tabla de origen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Source Table - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the selection and visibility of the referencing table.</source><target>Indica la selección y la visibilidad de la tabla de origen.</target>
+          <source>Specifies the selection and visibility of the referencing table.</source>
+          <target>Indica la selección y la visibilidad de la tabla de origen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Status - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Status</source><target>Estado</target>
+          <source>Status</source>
+          <target>Estado</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Status - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 848768200 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the marked table being referenced.</source><target>Especifica la tabla marcada a la que se hace referencia.</target>
+          <source>Specifies the marked table being referenced.</source>
+          <target>Especifica la tabla marcada a la que se hace referencia.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Target ID - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 347723741 - Field 848768200 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Target ID</source><target>Id. de destino</target>
+          <source>Target ID</source>
+          <target>Id. de destino</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Dependency Buffer - Field Target ID - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 2836406000 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of fields that can reference this table. Choose the count for details.</source><target>Especifica cuántos campos pueden hacer referencia a esta tabla. Seleccione el número para ver los detalles.</target>
+          <source>Specifies the number of fields that can reference this table. Choose the count for details.</source>
+          <target>Especifica cuántos campos pueden hacer referencia a esta tabla. Seleccione el número para ver los detalles.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Dependency Count - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 2836406000 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dependencies</source><target>Dependencias</target>
+          <source>Dependencies</source>
+          <target>Dependencias</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Dependency Count - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 2322725189 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether a direct dependency needs review.</source><target>Indica si hay que revisar alguna dependencia directa.</target>
+          <source>Specifies whether a direct dependency needs review.</source>
+          <target>Indica si hay que revisar alguna dependencia directa.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Review Dependencies - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 2322725189 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Review Dependencies</source><target>Revisar dependencias</target>
+          <source>Review Dependencies</source>
+          <target>Revisar dependencias</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Review Dependencies - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 490764600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Matching Reference</source>
+          <target>Referencia coincidente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the position in this result.</source>
+          <target>Indica la posición en el resultado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>Nº línea</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 4187395012 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the visible record that currently points to the marked table.</source>
+          <target>Indica el registro visible que hace referencia a la tabla marcada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Source Record - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 4187395012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Record</source>
+          <target>Registro de origen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Source Record - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Codeunit 980880173 - Method 3972927418 - NamedType 2040252749" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 (review across companies)</source><target>%1 (revisar en todas las empresas)</target>
+          <source>%1 (review across companies)</source>
+          <target>%1 (revisar en todas las empresas)</target>
           <note from="Developer" annotates="general" priority="2">%1 = selection or visibility of the referencing table</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method SetStatus - NamedType SharedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 980880173 - Method 2842628844 - NamedType 2397410650" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Read permission is required.</source><target>Se requiere permiso de lectura.</target>
+          <source>Read permission is required.</source>
+          <target>Se requiere permiso de lectura.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method TryIsEmpty - NamedType NoReadErr</note>
         </trans-unit>
         <trans-unit id="Page 226240711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Direct Dependencies</source><target>Dependencias directas</target>
+          <source>Direct Dependencies</source>
+          <target>Dependencias directas</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 226240711 - NamedType 1582893390" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Direct Dependencies for %1 %2</source><target>Dependencias directas de %1 %2</target>
+          <source>Direct Dependencies for %1 %2</source>
+          <target>Dependencias directas de %1 %2</target>
           <note from="Developer" annotates="general" priority="2">%1 = table ID, %2 = table name</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - NamedType TitleLbl</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2681387391 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Refreshes the selection and finds fields that may reference marked tables. Highlighted counts need review. Individual references are not validated.</source><target>Actualiza la selección y busca posibles referencias a las tablas marcadas. Revise las cifras resaltadas. No se validan referencias individuales.</target>
+          <source>Refreshes the selection and finds fields that may reference marked tables. Highlighted counts need review. Individual references are not validated.</source>
+          <target>Actualiza la selección y busca posibles referencias a las tablas marcadas. Revise las cifras resaltadas. No se validan referencias individuales.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action AnalyzeDependencies - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2681387391 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Analyze Dependencies</source><target>Analizar dependencias</target>
+          <source>Analyze Dependencies</source>
+          <target>Analizar dependencias</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action AnalyzeDependencies - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 250382704 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows referencing fields and the selection status of each source table.</source><target>Muestra los campos de referencia y el estado de selección de cada tabla de origen.</target>
+          <source>Shows referencing fields and the selection status of each source table.</source>
+          <target>Muestra los campos de referencia y el estado de selección de cada tabla de origen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ViewDependencies - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 250382704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>View Dependencies</source><target>Ver dependencias</target>
+          <source>View Dependencies</source>
+          <target>Ver dependencias</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ViewDependencies - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2248832108 - EnumValue 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Selected but blocked</source><target>Seleccionada pero bloqueada</target>
+          <source>Selected but blocked</source>
+          <target>Seleccionada pero bloqueada</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Dependency State - EnumValue Blocked - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2248832108 - EnumValue 1365275863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No visible records</source><target>Sin registros visibles</target>
+          <source>No visible records</source>
+          <target>Sin registros visibles</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Dependency State - EnumValue Empty - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2248832108 - EnumValue 156978454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Not selected</source><target>Sin seleccionar</target>
+          <source>Not selected</source>
+          <target>Sin seleccionar</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Dependency State - EnumValue Review - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2248832108 - EnumValue 90423963 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Selected</source><target>Seleccionada</target>
+          <source>Selected</source>
+          <target>Seleccionada</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Dependency State - EnumValue Selected - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2248832108 - EnumValue 4294440508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Not checked</source><target>Sin comprobar</target>
+          <source>Not checked</source>
+          <target>Sin comprobar</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Dependency State - EnumValue Unknown - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 2808141865 - NamedType 1507049974" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh the preview. The target must still be marked.</source>
+          <target>Actualice la vista previa. La tabla de destino debe seguir marcada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method AddSources - NamedType StaleErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 2808141865 - NamedType 1991907961" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add %1 entire table(s) to the deletion list?\\%2\\A later deletion affects ALL records in these tables, including unrelated records. Shared tables affect all companies. No records will be deleted now.</source>
+          <target>¿Agregar estas tablas completas a la lista de eliminación (total: %1)?\\%2\\Una eliminación posterior afectará a TODOS los registros, incluso los no relacionados. Las tablas compartidas afectan a todas las empresas. Ahora no se eliminará ningún registro.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of tables, %2 = table IDs and names</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method AddSources - NamedType AddQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 2808141865 - NamedType 2014621826" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All selected tables are already on the deletion list.</source>
+          <target>Todas las tablas seleccionadas ya están en la lista de eliminación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method AddSources - NamedType AlreadySelectedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 702822120 - NamedType 3950098385" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analyzing dependencies...\Source table ID: #1########\Relations checked: #2####################\Progress: #3########</source>
+          <target>Analizando dependencias...\Id. de tabla de origen: #1########\Relaciones comprobadas: #2####################\Progreso: #3########</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID, %2 = checked / total, %3 = percent</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method Analyze - NamedType ProgressLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 4081693101 - NamedType 1507049974" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh the preview and select dependencies of the same target table.</source>
+          <target>Actualice la vista previa y seleccione dependencias de la misma tabla de destino.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method CollectSource - NamedType StaleErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 4081693101 - NamedType 1830439019" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update the table list before adding this source.</source>
+          <target>Actualice la lista de tablas antes de agregar esta tabla de origen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method CollectSource - NamedType MissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 561276925 - NamedType 1507049974" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh the preview. The selection has changed.</source>
+          <target>Actualice la vista previa. La selección ha cambiado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method MarkSources - NamedType StaleErr</note>
+        </trans-unit>
+        <trans-unit id="Page 226240711 - Action 1092479942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select one or more rows. Each source table is added once. A later deletion affects every record in those tables, including unrelated records.</source>
+          <target>Seleccione una o varias filas. Cada tabla se agrega una sola vez. Una eliminación posterior afecta a todos sus registros, incluso los no relacionados.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Action AddSourceTable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 226240711 - Action 1092479942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add Selected Tables to Deletion List</source>
+          <target>Agregar tablas seleccionadas a la lista de eliminación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Action AddSourceTable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 2808141865 - NamedType 3306272166" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not added: %1</source><target>No se agregaron: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = tables and reasons</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method AddSources - NamedType SkippedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1765724988 - NamedType 971311520" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The field can refer to different records depending on other fields. Check the rows manually.</source><target>El campo puede apuntar a distintos registros según otros campos. Revise las filas manualmente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method FindMatches - NamedType ConditionalLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1765724988 - NamedType 1291626993" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identifying a record in the marked table requires several fields. This field alone is not enough.</source><target>Para identificar un registro de la tabla marcada se necesitan varios campos. Este campo no basta.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method FindMatches - NamedType CompositeLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1765724988 - NamedType 2373067909" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This field cannot be compared directly with the identifier of the marked table.</source><target>No se puede comparar directamente este campo con el identificador de la tabla marcada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method FindMatches - NamedType IncompatibleLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1678895745 - NamedType 2205849964" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 is protected.</source><target>La tabla %1 está protegida.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method InspectionIssue - NamedType ProtectedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1678895745 - NamedType 872180289" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 is not a regular data table.</source><target>La tabla %1 no es una tabla de datos normal.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method InspectionIssue - NamedType UnsupportedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1678895745 - NamedType 4018432867" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 could not be read. Check access and availability.</source><target>No se pudo leer la tabla %1. Compruebe el acceso y la disponibilidad.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method InspectionIssue - NamedType UnreadableLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1076070925 - NamedType 16173077" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh the preview. The target must still be marked.</source><target>Actualice la vista previa. La tabla de destino debe seguir marcada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method PairIssue - NamedType TargetLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1076070925 - NamedType 2448125085" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This table is already on the deletion list. Choose a table that will be kept.</source><target>Esta tabla ya figura en la lista de eliminación. Elija una tabla cuyos datos se conservarán.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method PairIssue - NamedType SelectedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 980880173 - Method 1076070925 - NamedType 1068406684" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This field no longer refers to the marked table. Refresh the preview.</source><target>Este campo ya no apunta a la tabla marcada. Actualice la vista previa.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Dependency Mgt. - Method PairIssue - NamedType ChangedLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 226240711 - Action 4070552210 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows records that would lose their link if you deleted the marked table. Checks only the current field and visible records in this company.</source><target>Muestra los registros que perderían su vínculo al eliminar los datos marcados. Solo se comprueban el campo actual y los registros visibles en esta empresa.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Action CheckReferences - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 226240711 - Action 4070552210 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Affected Records</source><target>Ver registros afectados</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Action CheckReferences - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 226240711 - Action 4070552210 - Method 1377591017 - NamedType 2043203858" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot check %1 (%2), field %3 automatically.\\%4</source><target>No se puede comprobar automáticamente el campo %3 de %1 (%2).\\%4</target>
+          <note from="Developer" annotates="general" priority="2">%1 = source table name, %2 = ID, %3 = field, %4 = reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Dependencies - Action CheckReferences - Method OnAction - NamedType CannotCheckMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1025820902 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Affected Records</source><target>Registros afectados</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Dependency Matches - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1025820902 - Method 4176112761 - NamedType 1550905289" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1: %2 affected records</source><target>%1: %2 registros afectados</target>
+          <note from="Developer" annotates="general" priority="2">%1 = field, %2 = count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Dependency Matches - Method SetMatches - NamedType MatchesLbl</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 10237230 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the fields and values that identify the affected record.</source><target>Especifica los campos y valores que identifican el registro afectado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Record Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 10237230 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Key</source><target>Clave del registro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Record Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 2038755180 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value linking this record to the marked table.</source><target>Indica el valor que vincula este registro con la tabla marcada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Reference Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 490764600 - Field 2038755180 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reference Value</source><target>Valor vinculado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Dependency Match - Field Reference Value - Property Caption</note>
         </trans-unit>
       </group>
     </body>

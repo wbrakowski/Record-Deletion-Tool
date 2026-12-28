@@ -259,6 +259,10 @@ page 50013 "Deletion Preview"
             exit;
         Details.SetTarget(TempDetails, Rec."Table ID", Rec."Table Name");
         Details.RunModal();
+        if Details.SelectionChanged() then begin
+            LoadPreview();
+            CurrPage.Update(false);
+        end;
     end;
 
     local procedure ShowRecords()

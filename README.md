@@ -13,13 +13,13 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 Review shared tables carefully. Deleting their rows affects all companies. Warnings also identify missing or indirect delete permissions, unsupported backup fields and missing or filtered backups. The timestamp describes the latest backup entry only. Check its age and contents before deleting. Counts and permissions are a snapshot. Security filters, concurrent writes, trigger effects and data dependencies can change the outcome. The preview does not verify recovery or predict broken relations.
 
-#### Direct dependencies
+### Incoming references before deletion
 
-In **Preview Deletion**, choose **Analyze Dependencies** to refresh all marks and find fields that can reference the marked tables. **Refresh Preview** repeats the analysis until you close the preview. Choose a **Dependencies** count or **View Dependencies** to inspect the referencing tables and fields.
+In **Preview Deletion**, choose **Analyze Dependencies** to refresh all marks and find direct inbound table relations. The count is the number of source fields, including self-references and conditional links. **Refresh Preview** repeats the analysis. Open **View Dependencies** to see which sources are unmarked, selected, empty, blocked or unavailable. Check other companies separately for shared data.
 
-The count includes each direct source field once per target, including self-references and conditional relations. **Review Dependencies** flags nonempty unselected sources, blocked selections, unavailable checks and shared targets. **No visible records** reflects your current read access. For shared targets, review the impact in other companies separately.
+For an unmarked source, **Show Affected Records** scans the visible rows in this company on demand. Each row shows the source record key and the value linking it to the marked table. For example, two orders for one customer show distinct document numbers and the same customer number. This can take time on large tables. Blank text and null GUIDs are ignored. Conditions, alternatives, composite keys and unsupported types require manual review. The analysis cannot predict trigger effects, indirect links, hidden records or references implemented only in code.
 
-This is a metadata check. It does not evaluate conditions against individual rows, follow indirect links, detect references implemented only in code or predict trigger effects. A highlighted count is a reason to investigate. It does not establish that deleting the target will orphan records. The analysis never adds tables to the selection.
+During analysis, a progress dialog shows the source table ID, the number of relations checked and the percentage complete. Close **Affected Records** to return to **Direct Dependencies**. Select one or more rows and choose **Add Selected Tables to Deletion List**. The confirmation lists each new source table once and explains which sources were skipped. For example, when Customer is marked, choose the Customer No. field on Cust. Ledger Entry to see which entries would lose their customer link. Already marked tables are skipped. A later deletion affects every record in these tables, including unrelated records. Cancel to leave all marks unchanged. Review the expanded selection before deletion. The analysis itself never deletes records or changes profiles.
 
 ### Deletion profiles
 
