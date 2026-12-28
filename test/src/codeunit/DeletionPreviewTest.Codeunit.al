@@ -1,6 +1,8 @@
 namespace RecordDeletionTool.Test;
 
+using Microsoft.Foundation.Company;
 using RecordDeletionTool;
+using System.Globalization;
 using System.TestLibraries.Utilities;
 
 codeunit 60011 "Deletion Preview Test"
@@ -111,6 +113,62 @@ codeunit 60011 "Deletion Preview Test"
         Assert.IsTrue(PreviewPage.Last(), 'Expected a readable table.');
         PreviewPage."Table ID".AssertEquals(Database::"Test Buffer");
         Assert.IsTrue(PreviewPage.ViewRecords.Enabled(), 'Expected drilldown.');
+    end;
+
+    [Test]
+    procedure DetectSharedTablesAndUnsupportedFields()
+    begin
+        GuardSelection();
+        MarkTable(Database::"Allowed Language");
+        MarkTable(Database::"Company Information");
+
+        Preview.Build(TempBuffer, Total, EmptyCount, BlockedCount);
+
+        Assert.IsTrue(TempBuffer.Get(Database::"Allowed Language"), 'Shared table missing.');
+        Assert.IsTrue(TempBuffer."All Companies" and TempBuffer.Warning, 'Expected a shared data warning.');
+        Assert.IsTrue(TempBuffer.Get(Database::"Company Information"), 'Company table missing.');
+        Assert.IsFalse(TempBuffer."All Companies", 'Company information is company-specific.');
+        Assert.AreEqual('Unsupported fields skipped', TempBuffer.Coverage, 'The picture cannot be backed up.');
+        RestoreSelection();
+    end;
+
+    [Test]
+    procedure RefreshShowsLatestFilteredBackup()
+    var
+        OlderBackup: Record "Table Backup";
+        Backup: Record "Table Backup";
+    begin
+        GuardSelection();
+        MarkTable(Database::"Test Buffer");
+        Backup.SetRange("Table ID", Database::"Test Buffer");
+        Assert.IsTrue(Backup.IsEmpty(), 'Use a test buffer without backups.');
+        Preview.Build(TempBuffer, Total, EmptyCount, BlockedCount);
+        Assert.IsTrue(TempBuffer.Get(Database::"Test Buffer"), 'Missing preview.');
+        Assert.AreEqual('No backup', TempBuffer."Backup Status", 'Missing backup expected.');
+        Assert.AreEqual('Direct', TempBuffer."Delete Access", 'Expected direct delete permission.');
+
+        Backup.Init();
+        Backup."Table ID" := Database::"Test Buffer";
+        Backup.Insert(true);
+        OlderBackup := Backup;
+        OlderBackup."Backup Date Time" := Backup."Backup Date Time" - 60000;
+        OlderBackup.Modify(false);
+        Preview.Build(TempBuffer, Total, EmptyCount, BlockedCount);
+        Assert.IsTrue(TempBuffer.Get(Database::"Test Buffer"), 'Missing preview.');
+        Assert.AreEqual('Unfiltered backup', TempBuffer."Backup Status", 'Check backup type.');
+        Assert.AreEqual(OlderBackup."Backup Date Time", TempBuffer."Last Backup", 'Expected the only backup.');
+        Backup."Entry No." := 0;
+        Backup."Filter View" := 'WHERE';
+        Backup.Insert(true);
+        Assert.IsTrue(Backup."Backup Date Time" > OlderBackup."Backup Date Time", 'Expected distinct timestamps.');
+        Preview.Build(TempBuffer, Total, EmptyCount, BlockedCount);
+        Assert.IsTrue(TempBuffer.Get(Database::"Test Buffer"), 'Missing preview.');
+        Assert.AreEqual(Backup."Backup Date Time", TempBuffer."Last Backup", 'Check backup date.');
+        Assert.AreEqual('Filtered backup', TempBuffer."Backup Status", 'Expected filtered backup.');
+        Assert.IsTrue(TempBuffer.Warning, 'A partial backup needs review.');
+        Backup.Delete(false);
+        OlderBackup.Delete(false);
+        RestoreSelection();
     end;
 
     local procedure RestoreSelection()

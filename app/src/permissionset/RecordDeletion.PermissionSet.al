@@ -9,6 +9,7 @@ permissionset 50000 "Record Deletion"
     Caption = 'Record Deletion', Locked = true;
 
     Permissions =
+        table "Deletion Preview Buffer" = X,
         table "Deletion Profile" = X,
         tabledata "Deletion Profile" = RIMD,
         table "Deletion Profile Line" = X,
@@ -25,6 +26,7 @@ permissionset 50000 "Record Deletion"
         tabledata "Record Deletion Rel. Error" = RIMD,
         table "Table Backup" = X,
         tabledata "Table Backup" = RIMD,
+        codeunit "Deletion Preview Mgt." = X,
         codeunit "Deletion Profile Install" = X,
         codeunit "Deletion Profile JSON" = X,
         codeunit "Deletion Profile Mgt." = X,
@@ -36,11 +38,9 @@ permissionset 50000 "Record Deletion"
         codeunit "Table Backup Mgt." = X,
         page "Apply Deletion Profile" = X,
         page "Create Table Backup" = X,
+        page "Deletion Preview" = X,
         page "Deletion Profile Card" = X,
         page "Deletion Profile Lines" = X,
-        table "Deletion Preview Buffer" = X,
-        codeunit "Deletion Preview Mgt." = X,
-        page "Deletion Preview" = X,
         page "Deletion Profiles" = X,
         page "New Deletion Profile" = X,
         page "Record Anonymization Fields" = X,

@@ -5,6 +5,8 @@ page 50013 "Deletion Preview"
     ApplicationArea = All;
     Caption = 'Deletion Preview';
     PageType = Worksheet;
+    UsageCategory = None;
+    Permissions = tabledata "Record Deletion" = r;
     SourceTable = "Deletion Preview Buffer";
     SourceTableTemporary = true;
     Editable = false;
@@ -38,9 +40,14 @@ page 50013 "Deletion Preview"
                     Caption = 'Blocked Tables';
                     ToolTip = 'Specifies the number of protected or unreadable tables.';
                 }
+                field(WarningCount; WarningCount)
+                {
+                    Caption = 'Tables with Warnings';
+                    ToolTip = 'Specifies the number of counted tables with risks to review.';
+                }
                 label(Notice)
                 {
-                    Caption = 'Counts can change. Ready means the table could be counted. Delete permissions and trigger effects are not checked.';
+                    Caption = 'Counts can change. Check shared data and backups. Trigger effects and recovery are not verified.';
                 }
             }
             repeater(Tables)
@@ -61,6 +68,23 @@ page 50013 "Deletion Preview"
                     begin
                         ShowRecords();
                     end;
+                }
+                field("All Companies"; Rec."All Companies")
+                {
+                    Style = Unfavorable;
+                    StyleExpr = Rec."All Companies";
+                }
+                field("Delete Access"; Rec."Delete Access")
+                {
+                }
+                field("Backup Status"; Rec."Backup Status")
+                {
+                }
+                field("Last Backup"; Rec."Last Backup")
+                {
+                }
+                field("Coverage"; Rec."Coverage")
+                {
                 }
                 field(Status; Rec.Status)
                 {
@@ -101,7 +125,7 @@ page 50013 "Deletion Preview"
             }
             action(ShowIssues)
             {
-                Caption = 'Show Issues';
+                Caption = 'Show Blocked Tables';
                 ToolTip = 'Shows only protected or unreadable tables. Choose again to show all marked tables.';
                 Image = Filter;
 
@@ -132,6 +156,7 @@ page 50013 "Deletion Preview"
         SelectedTables: Integer;
         EmptyCount: Integer;
         BlockedCount: Integer;
+        WarningCount: Integer;
         CountText: Text;
         CanView: Boolean;
         IssuesOnly: Boolean;
@@ -159,6 +184,9 @@ page 50013 "Deletion Preview"
     begin
         Preview.Build(Rec, Total, EmptyCount, BlockedCount);
         SelectedTables := Rec.Count();
+        Rec.SetRange(Warning, true);
+        WarningCount := Rec.Count();
+        Rec.SetRange(Warning);
         ApplyFilter();
     end;
 

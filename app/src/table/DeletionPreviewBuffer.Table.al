@@ -35,6 +35,37 @@ table 50008 "Deletion Preview Buffer"
             Caption = 'Blocked';
             ToolTip = 'Specifies whether the preview detected an issue.';
         }
+        field(6; "All Companies"; Boolean)
+        {
+            Caption = 'Shared Data';
+            ToolTip = 'Specifies whether deletion affects all companies.';
+        }
+        field(7; "Delete Access"; Text[50])
+        {
+            Caption = 'Delete Permission';
+            ToolTip = 'Specifies the effective table permission. Security filters and triggers can still restrict deletion.';
+        }
+        field(8; "Backup Status"; Text[80])
+        {
+            Caption = 'Backup Status';
+            ToolTip = 'Specifies whether the latest backup used a filter. A backup entry does not guarantee recovery.';
+        }
+        field(9; "Last Backup"; DateTime)
+        {
+            Caption = 'Last Backup';
+            ToolTip = 'Specifies the latest backup time for this table in this company.';
+        }
+        field(10; "Coverage"; Text[80])
+        {
+            Caption = 'Backup Fields';
+            ToolTip = 'Specifies whether backup skips unsupported field types.';
+        }
+        field(11; "Warning"; Boolean)
+        {
+            AllowInCustomizations = Never;
+            Caption = 'Warning';
+            ToolTip = 'Specifies whether scope, permissions or backup risks need review.';
+        }
     }
 
     keys
