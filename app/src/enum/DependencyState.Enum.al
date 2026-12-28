@@ -5,7 +5,11 @@ enum 50015 "Dependency State"
     Access = Internal;
     Extensible = false;
 
-    value(0; "Unknown")
+    value(0; " ")
+    {
+        Caption = ' ', Locked = true;
+    }
+    value(5; "Unknown")
     {
         Caption = 'Not checked';
     }

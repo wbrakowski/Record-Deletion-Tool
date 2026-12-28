@@ -6,7 +6,10 @@ All notable changes to the Record Deletion Tool are documented in this file. The
 
 ### Added
 
-- Analyze direct dependencies from the deletion preview and inspect source fields, selection status and review flags without changing marks.
+- Show the record key and reference value in each affected row instead of a repeated field caption.
+- Explain why a field cannot be checked automatically. List unavailable sources separately before adding eligible tables to the deletion list.
+- Analyze incoming references, inspect matching records and add multiple selected source tables to the deletion list after one confirmation. A progress dialog tracks the analysis.
+
 - Preview Deletion shows counts, shared tables, effective delete permissions, backup timestamps and field limitations without changing data.
 
 - Added a Profiles action group on Record Deletion. Apply, save, update and generate profiles directly. The apply dialog previews the description and table count and offers replace or add.
