@@ -1,0 +1,184 @@
+namespace RecordDeletionTool;
+
+page 50013 "Deletion Preview"
+{
+    ApplicationArea = All;
+    Caption = 'Deletion Preview';
+    PageType = Worksheet;
+    SourceTable = "Deletion Preview Buffer";
+    SourceTableTemporary = true;
+    Editable = false;
+    LinksAllowed = false;
+    SaveValues = false;
+
+    layout
+    {
+        area(Content)
+        {
+            group(Summary)
+            {
+                Caption = 'All marked tables, including those hidden by filters';
+                field(SelectedTables; SelectedTables)
+                {
+                    Caption = 'Selected Tables';
+                    ToolTip = 'Specifies the number of marked tables in this company.';
+                }
+                field(Total; Total)
+                {
+                    Caption = 'Visible Records';
+                    ToolTip = 'Specifies the sum of readable rows, excluding blocked tables and any trigger effects.';
+                }
+                field(EmptyCount; EmptyCount)
+                {
+                    Caption = 'Empty Tables';
+                    ToolTip = 'Specifies the number of tables with no visible records.';
+                }
+                field(BlockedCount; BlockedCount)
+                {
+                    Caption = 'Blocked Tables';
+                    ToolTip = 'Specifies the number of protected or unreadable tables.';
+                }
+                label(Notice)
+                {
+                    Caption = 'Counts can change. Ready means the table could be counted. Delete permissions and trigger effects are not checked.';
+                }
+            }
+            repeater(Tables)
+            {
+                field("Table ID"; Rec."Table ID")
+                {
+                }
+                field("Table Name"; Rec."Table Name")
+                {
+                }
+                field(Records; CountText)
+                {
+                    Caption = 'Records';
+                    ToolTip = 'Specifies the visible record count. A blank means the count is unavailable.';
+                    DrillDown = true;
+
+                    trigger OnDrillDown()
+                    begin
+                        ShowRecords();
+                    end;
+                }
+                field(Status; Rec.Status)
+                {
+                    Style = Unfavorable;
+                    StyleExpr = Rec.Blocked;
+                }
+            }
+        }
+    }
+
+    actions
+    {
+        area(Processing)
+        {
+            action(ViewRecords)
+            {
+                Caption = 'View Records';
+                ToolTip = 'Opens the records of the current table.';
+                Image = Table;
+                Enabled = CanView;
+
+                trigger OnAction()
+                begin
+                    ShowRecords();
+                end;
+            }
+            action(RefreshPreview)
+            {
+                Caption = 'Refresh Preview';
+                ToolTip = 'Reads the current selection and counts the records again.';
+                Image = Refresh;
+
+                trigger OnAction()
+                begin
+                    LoadPreview();
+                    CurrPage.Update(false);
+                end;
+            }
+            action(ShowIssues)
+            {
+                Caption = 'Show Issues';
+                ToolTip = 'Shows only protected or unreadable tables. Choose again to show all marked tables.';
+                Image = Filter;
+
+                trigger OnAction()
+                begin
+                    IssuesOnly := not IssuesOnly;
+                    ApplyFilter();
+                    CurrPage.Update(false);
+                end;
+            }
+        }
+        area(Promoted)
+        {
+            actionref(ViewRecords_Promoted; ViewRecords)
+            {
+            }
+            actionref(RefreshPreview_Promoted; RefreshPreview)
+            {
+            }
+            actionref(ShowIssues_Promoted; ShowIssues)
+            {
+            }
+        }
+    }
+
+    var
+        Total: BigInteger;
+        SelectedTables: Integer;
+        EmptyCount: Integer;
+        BlockedCount: Integer;
+        CountText: Text;
+        CanView: Boolean;
+        IssuesOnly: Boolean;
+
+    trigger OnOpenPage()
+    begin
+        LoadPreview();
+    end;
+
+    trigger OnAfterGetRecord()
+    begin
+        CountText := '';
+        if not Rec.Blocked then
+            CountText := Format(Rec."Record Count");
+    end;
+
+    trigger OnAfterGetCurrRecord()
+    begin
+        CanView := (Rec."Table ID" > 0) and not Rec.Blocked;
+    end;
+
+    local procedure LoadPreview()
+    var
+        Preview: Codeunit "Deletion Preview Mgt.";
+    begin
+        Preview.Build(Rec, Total, EmptyCount, BlockedCount);
+        SelectedTables := Rec.Count();
+        ApplyFilter();
+    end;
+
+    local procedure ApplyFilter()
+    begin
+        Rec.SetRange(Blocked);
+        if IssuesOnly then
+            Rec.SetRange(Blocked, true);
+        if not Rec.FindFirst() then
+            Clear(CanView);
+    end;
+
+    local procedure ShowRecords()
+    var
+        Selection: Record "Record Deletion";
+        Deletion: Codeunit "Record Deletion Mgt.";
+    begin
+        if Rec.Blocked or (Rec."Table ID" <= 0) then
+            exit;
+        if Selection.Get(Rec."Table ID") then
+            Deletion.ViewRecords(Selection);
+    end;
+}

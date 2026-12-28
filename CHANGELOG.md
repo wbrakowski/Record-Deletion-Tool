@@ -6,6 +6,8 @@ All notable changes to the Record Deletion Tool are documented in this file. The
 
 ### Added
 
+- Preview Deletion shows visible record counts and issues across all marked tables without changing data.
+
 - Added a Profiles action group on Record Deletion. Apply, save, update and generate profiles directly. The apply dialog previews the description and table count and offers replace or add.
 
 - Added shared deletion profiles, five starting profiles, a generator based on the existing ten suggestion groups, and JSON import and export.
