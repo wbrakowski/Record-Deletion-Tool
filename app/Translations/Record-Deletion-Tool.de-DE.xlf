@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
   <file datatype="xml" source-language="en-US" target-language="de-DE" original="Record-Deletion-Tool">
     <body>
@@ -1719,187 +1719,368 @@
           <note from="Xliff Generator" annotates="general" priority="3">Enum Record Deletion Log Operation - EnumValue Deletion - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Deletion Preview</source><target>Löschvorschau</target>
+          <source>Deletion Preview</source>
+          <target>Löschvorschau</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2925429196 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether deletion affects all companies.</source>
+          <target>Gibt an, ob die Löschung alle Mandanten betrifft.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field All Companies - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2925429196 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shared Data</source>
+          <target>Mandantenübergreifend</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field All Companies - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2629356942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the latest backup used a filter. A backup entry does not guarantee recovery.</source>
+          <target>Gibt an, ob die letzte Sicherung gefiltert war. Ein Eintrag garantiert keine Wiederherstellung.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Backup Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2629356942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Status</source>
+          <target>Sicherungsstatus</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Backup Status - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3543129988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether the preview detected an issue.</source><target>Gibt an, ob die Vorschau ein Problem erkannt hat.</target>
+          <source>Specifies whether the preview detected an issue.</source>
+          <target>Gibt an, ob die Vorschau ein Problem erkannt hat.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Blocked - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Blocked</source><target>Blockiert</target>
+          <source>Blocked</source>
+          <target>Blockiert</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Blocked - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 1335298042 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether backup skips unsupported field types.</source>
+          <target>Gibt an, ob die Sicherung nicht unterstützte Feldtypen überspringt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Coverage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 1335298042 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Fields</source>
+          <target>Felder der Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Coverage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 3159270775 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the effective table permission. Security filters and triggers can still restrict deletion.</source>
+          <target>Zeigt die effektive Tabellenberechtigung. Sicherheitsfilter und Trigger können die Löschung einschränken.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Delete Access - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 3159270775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Permission</source>
+          <target>Löschberechtigung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Delete Access - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2137681024 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the latest backup time for this table in this company.</source>
+          <target>Gibt den letzten Sicherungszeitpunkt dieser Tabelle im aktuellen Mandanten an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Last Backup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 2137681024 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Backup</source>
+          <target>Letzte Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Last Backup - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1466753002 - Field 1712771946 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of visible records at the last refresh.</source><target>Gibt die Anzahl der sichtbaren Datensätze bei der letzten Aktualisierung an.</target>
+          <source>Specifies the number of visible records at the last refresh.</source>
+          <target>Gibt die Anzahl der sichtbaren Datensätze bei der letzten Aktualisierung an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Record Count - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 1712771946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Record Count</source><target>Anzahl Datensätze</target>
+          <source>Record Count</source>
+          <target>Anzahl Datensätze</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Record Count - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the count result or the reason the count is unavailable.</source><target>Gibt das Zählergebnis oder den Grund für die fehlende Anzahl an.</target>
+          <source>Specifies the count result or the reason the count is unavailable.</source>
+          <target>Gibt das Zählergebnis oder den Grund für die fehlende Anzahl an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Status - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Status</source><target>Status</target>
+          <source>Status</source>
+          <target>Status</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Status - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the table selected for deletion.</source><target>Gibt die zum Löschen ausgewählte Tabelle an.</target>
+          <source>Specifies the table selected for deletion.</source>
+          <target>Gibt die zum Löschen ausgewählte Tabelle an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Table ID - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Table ID</source><target>Tabellen-ID</target>
+          <source>Table ID</source>
+          <target>Tabellen-ID</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Table ID - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the name of the selected table.</source><target>Gibt den Namen der ausgewählten Tabelle an.</target>
+          <source>Specifies the name of the selected table.</source>
+          <target>Gibt den Namen der ausgewählten Tabelle an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Table Name - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Table 1466753002 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Table Name</source><target>Tabellenname</target>
+          <source>Table Name</source>
+          <target>Tabellenname</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Table Name - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 3955473374 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether scope, permissions or backup risks need review.</source>
+          <target>Gibt an, ob Umfang, Berechtigungen oder Sicherungsrisiken geprüft werden müssen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Warning - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1466753002 - Field 3955473374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Warning</source>
+          <target>Warnung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Preview Buffer - Field Warning - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 1211034903 - NamedType 1488981251" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Review</source>
+          <target>Prüfen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method EvaluateTable - NamedType RiskLbl</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1973297242 - Method 1211034903 - NamedType 2205849964" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Protected table</source><target>Geschützte Tabelle</target>
+          <source>Protected table</source>
+          <target>Geschützte Tabelle</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method EvaluateTable - NamedType ProtectedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1973297242 - Method 1211034903 - NamedType 2695284436" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Unavailable or no read permission</source><target>Nicht verfügbar oder keine Leseberechtigung</target>
+          <source>Unavailable or no read permission</source>
+          <target>Nicht verfügbar oder keine Leseberechtigung</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method EvaluateTable - NamedType UnavailableLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1973297242 - Method 1211034903 - NamedType 436939961" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Empty</source><target>Leer</target>
+          <source>Empty</source>
+          <target>Leer</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method EvaluateTable - NamedType EmptyLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1973297242 - Method 1211034903 - NamedType 2214933811" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Ready</source><target>Bereit</target>
+          <source>Ready</source>
+          <target>Bereit</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method EvaluateTable - NamedType ReadyLbl</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 1128910002" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No backup</source>
+          <target>Keine Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType MissingLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 1539723085" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filtered backup</source>
+          <target>Gefilterte Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType FilteredLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 3490717560" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unfiltered backup</source>
+          <target>Ungefilterte Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType FoundLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 1199810227" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unsupported fields skipped</source>
+          <target>Nicht unterstützte Felder werden übersprungen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType PartialLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 3024541320" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Supported types</source>
+          <target>Unterstützte Feldtypen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType SupportedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 988978842 - NamedType 1773691126" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unknown</source>
+          <target>Unbekannt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method InspectRisks - NamedType UnknownLbl</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1973297242 - Method 330064696 - NamedType 2397410650" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Read permission is required.</source><target>Eine Leseberechtigung ist erforderlich.</target>
+          <source>Read permission is required.</source>
+          <target>Eine Leseberechtigung ist erforderlich.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method TryCount - NamedType NoReadErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 492853494 - NamedType 3205493865" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Direct</source>
+          <target>Direkt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method TryDeleteAccess - NamedType DirectLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 492853494 - NamedType 1678760612" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indirect</source>
+          <target>Indirekt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method TryDeleteAccess - NamedType IndirectLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1973297242 - Method 492853494 - NamedType 2945922260" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No delete permission</source>
+          <target>Keine Löschberechtigung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Preview Mgt. - Method TryDeleteAccess - NamedType NoneLbl</note>
+        </trans-unit>
         <trans-unit id="Page 469585690 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Deletion Preview</source><target>Löschvorschau</target>
+          <source>Deletion Preview</source>
+          <target>Löschvorschau</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 2166945456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>All marked tables, including those hidden by filters</source><target>Alle markierten Tabellen, auch durch Filter ausgeblendete</target>
+          <source>All marked tables, including those hidden by filters</source>
+          <target>Alle markierten Tabellen, auch durch Filter ausgeblendete</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Summary - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 3888952237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of protected or unreadable tables.</source><target>Gibt die Anzahl geschützter oder nicht lesbarer Tabellen an.</target>
+          <source>Specifies the number of protected or unreadable tables.</source>
+          <target>Gibt die Anzahl geschützter oder nicht lesbarer Tabellen an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control BlockedCount - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 3888952237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Blocked Tables</source><target>Blockierte Tabellen</target>
+          <source>Blocked Tables</source>
+          <target>Blockierte Tabellen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control BlockedCount - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 2501427802 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of tables with no visible records.</source><target>Gibt die Anzahl der Tabellen ohne sichtbare Datensätze an.</target>
+          <source>Specifies the number of tables with no visible records.</source>
+          <target>Gibt die Anzahl der Tabellen ohne sichtbare Datensätze an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control EmptyCount - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 2501427802 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Empty Tables</source><target>Leere Tabellen</target>
+          <source>Empty Tables</source>
+          <target>Leere Tabellen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control EmptyCount - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 2950050790 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Counts can change. Ready means the table could be counted. Delete permissions and trigger effects are not checked.</source><target>Die Anzahl kann sich ändern. „Bereit“ bedeutet, dass die Zählung erfolgreich war. Löschberechtigungen und Auswirkungen von Triggern werden nicht geprüft.</target>
+          <source>Counts can change. Check shared data and backups. Trigger effects and recovery are not verified.</source>
+          <target>Anzahlen können sich ändern. Mandantenübergreifende Daten und Sicherungen prüfen. Triggerfolgen und Wiederherstellbarkeit werden nicht geprüft.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Notice - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 3919184544 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the number of marked tables in this company.</source><target>Gibt die Anzahl der markierten Tabellen in diesem Mandanten an.</target>
+          <source>Specifies the number of marked tables in this company.</source>
+          <target>Gibt die Anzahl der markierten Tabellen in diesem Mandanten an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control SelectedTables - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 3919184544 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Selected Tables</source><target>Ausgewählte Tabellen</target>
+          <source>Selected Tables</source>
+          <target>Ausgewählte Tabellen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control SelectedTables - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 245426702 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the sum of readable rows, excluding blocked tables and any trigger effects.</source><target>Gibt die Summe der lesbaren Datensätze ohne blockierte Tabellen und Triggerauswirkungen an.</target>
+          <source>Specifies the sum of readable rows, excluding blocked tables and any trigger effects.</source>
+          <target>Gibt die Summe der lesbaren Datensätze ohne blockierte Tabellen und Triggerauswirkungen an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Total - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 245426702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Visible Records</source><target>Sichtbare Datensätze</target>
+          <source>Visible Records</source>
+          <target>Sichtbare Datensätze</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Total - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 469585690 - Control 2836394131 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of counted tables with risks to review.</source>
+          <target>Gibt die Anzahl der gezählten Tabellen mit zu prüfenden Risiken an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control WarningCount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 469585690 - Control 2836394131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tables with Warnings</source>
+          <target>Tabellen mit Warnungen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control WarningCount - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 469585690 - Control 14793010 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the visible record count. A blank means the count is unavailable.</source><target>Gibt die Anzahl sichtbarer Datensätze an. Ein leeres Feld bedeutet, dass die Anzahl nicht verfügbar ist.</target>
+          <source>Specifies the visible record count. A blank means the count is unavailable.</source>
+          <target>Gibt die Anzahl sichtbarer Datensätze an. Ein leeres Feld bedeutet, dass die Anzahl nicht verfügbar ist.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Records - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Control 14793010 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Records</source><target>Datensätze</target>
+          <source>Records</source>
+          <target>Datensätze</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Control Records - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2624872009 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Reads the current selection and counts the records again.</source><target>Liest die aktuelle Auswahl und zählt die Datensätze erneut.</target>
+          <source>Reads the current selection and counts the records again.</source>
+          <target>Liest die aktuelle Auswahl und zählt die Datensätze erneut.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action RefreshPreview - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2624872009 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Refresh Preview</source><target>Vorschau aktualisieren</target>
+          <source>Refresh Preview</source>
+          <target>Vorschau aktualisieren</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action RefreshPreview - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 1831001291 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows only protected or unreadable tables. Choose again to show all marked tables.</source><target>Zeigt nur geschützte oder nicht lesbare Tabellen an. Erneut wählen, um alle markierten Tabellen anzuzeigen.</target>
+          <source>Shows only protected or unreadable tables. Choose again to show all marked tables.</source>
+          <target>Zeigt nur geschützte oder nicht lesbare Tabellen an. Erneut wählen, um alle markierten Tabellen anzuzeigen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ShowIssues - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 1831001291 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show Issues</source><target>Probleme anzeigen</target>
+          <source>Show Blocked Tables</source>
+          <target>Blockierte Tabellen anzeigen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ShowIssues - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2549815061 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Opens the records of the current table.</source><target>Öffnet die Datensätze der aktuellen Tabelle.</target>
+          <source>Opens the records of the current table.</source>
+          <target>Öffnet die Datensätze der aktuellen Tabelle.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ViewRecords - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 469585690 - Action 2549815061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>View Records</source><target>Datensätze anzeigen</target>
+          <source>View Records</source>
+          <target>Datensätze anzeigen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Preview - Action ViewRecords - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3025933651 - Action 3466789202 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Counts records in all marked tables without deleting data or running triggers.</source><target>Zählt die Datensätze in allen markierten Tabellen, ohne Daten zu löschen oder Trigger auszuführen.</target>
+          <source>Counts records in all marked tables without deleting data or running triggers.</source>
+          <target>Zählt die Datensätze in allen markierten Tabellen, ohne Daten zu löschen oder Trigger auszuführen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action PreviewDeletion - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3025933651 - Action 3466789202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Preview Deletion</source><target>Löschvorschau</target>
+          <source>Preview Deletion</source>
+          <target>Löschvorschau</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action PreviewDeletion - Property Caption</note>
         </trans-unit>

@@ -9,9 +9,9 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ### Preview deletion
 
-On **Record Deletion**, choose **Preview Deletion** beside the delete actions. The preview includes every marked table in the current company, even rows hidden by page filters. It does not change marks, create backups, log deletions or execute delete triggers.
+**Preview Deletion** reads every marked table in the current company, including marks hidden by page filters. It does not delete records, run delete triggers, change marks, log deletions or create backups. Select **Refresh Preview** to recount or **Show Blocked Tables** to filter unavailable and protected tables. Totals always cover the entire selection. Blank counts are excluded.
 
-**Visible Records** totals the records you can read. A blank count indicates a protected or unavailable table. **Ready** confirms a successful count only. Permissions, security filters, concurrent edits and trigger effects can change what a deletion affects. Choose **Show Issues** to toggle the problem filter, **View Records** to inspect a readable table or **Refresh Preview** to reload all marks and counts. Close the preview to return to the original selection and review it before deleting.
+Review shared tables carefully. Deleting their rows affects all companies. Warnings also identify missing or indirect delete permissions, unsupported backup fields and missing or filtered backups. The timestamp describes the latest backup entry only. Check its age and contents before deleting. Counts and permissions are a snapshot. Security filters, concurrent writes, trigger effects and data dependencies can change the outcome. The preview does not verify recovery or predict broken relations.
 
 ### Deletion profiles
 
@@ -40,7 +40,7 @@ These are starting points. Review every table with the process owner. A profile 
 - **Deletion log**: every deletion is logged per table (number of records, trigger setting, user, time), see the "Deletion Log" action
 
 ### 🔍 Relationship Validation
-- Automatically checks table relationships before deletion
+- Checks existing table relationships on request before deletion
 - Identifies records that would cause orphaned data
 - Displays validation errors for review before proceeding
 - Prevents accidental data integrity issues
