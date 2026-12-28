@@ -13,6 +13,14 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 Review shared tables carefully. Deleting their rows affects all companies. Warnings also identify missing or indirect delete permissions, unsupported backup fields and missing or filtered backups. The timestamp describes the latest backup entry only. Check its age and contents before deleting. Counts and permissions are a snapshot. Security filters, concurrent writes, trigger effects and data dependencies can change the outcome. The preview does not verify recovery or predict broken relations.
 
+#### Direct dependencies
+
+In **Preview Deletion**, choose **Analyze Dependencies** to refresh all marks and find fields that can reference the marked tables. **Refresh Preview** repeats the analysis until you close the preview. Choose a **Dependencies** count or **View Dependencies** to inspect the referencing tables and fields.
+
+The count includes each direct source field once per target, including self-references and conditional relations. **Review Dependencies** flags nonempty unselected sources, blocked selections, unavailable checks and shared targets. **No visible records** reflects your current read access. For shared targets, review the impact in other companies separately.
+
+This is a metadata check. It does not evaluate conditions against individual rows, follow indirect links, detect references implemented only in code or predict trigger effects. A highlighted count is a reason to investigate. It does not establish that deleting the target will orphan records. The analysis never adds tables to the selection.
+
 ### Deletion profiles
 
 On **Record Deletion**, run **Insert/Update Tables** in the target company, then open **Profiles** on the action bar. Choose **Apply Profile** directly. Select a code to see the description and table count, choose **Replace Selection** or **Add to Selection**, then confirm with **OK**. **Cancel** leaves your marks unchanged. A profile stores table identities across companies. The checkboxes it updates belong to the current company and are shared by its users. Applying a profile never deletes business data. Check the marks again immediately before using a deletion action.

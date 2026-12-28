@@ -86,6 +86,22 @@ page 50013 "Deletion Preview"
                 field("Coverage"; Rec."Coverage")
                 {
                 }
+                field("Dependency Count"; Rec."Dependency Count")
+                {
+                    Visible = Analyzed;
+                    Style = Attention;
+                    StyleExpr = Rec."Review Dependencies";
+                    DrillDown = true;
+
+                    trigger OnDrillDown()
+                    begin
+                        ShowDependencies();
+                    end;
+                }
+                field("Review Dependencies"; Rec."Review Dependencies")
+                {
+                    Visible = Analyzed;
+                }
                 field(Status; Rec.Status)
                 {
                     Style = Unfavorable;
@@ -99,6 +115,31 @@ page 50013 "Deletion Preview"
     {
         area(Processing)
         {
+            action(AnalyzeDependencies)
+            {
+                Caption = 'Analyze Dependencies';
+                Image = View;
+                ToolTip = 'Refreshes the selection and finds fields that may reference marked tables. Highlighted counts need review. Individual references are not validated.';
+
+                trigger OnAction()
+                begin
+                    Analyzed := true;
+                    LoadPreview();
+                    CurrPage.Update(false);
+                end;
+            }
+            action(ViewDependencies)
+            {
+                Caption = 'View Dependencies';
+                Image = View;
+                Enabled = Analyzed;
+                ToolTip = 'Shows referencing fields and the selection status of each source table.';
+
+                trigger OnAction()
+                begin
+                    ShowDependencies();
+                end;
+            }
             action(ViewRecords)
             {
                 Caption = 'View Records';
@@ -139,6 +180,12 @@ page 50013 "Deletion Preview"
         }
         area(Promoted)
         {
+            actionref(AnalyzeDependencies_Promoted; AnalyzeDependencies)
+            {
+            }
+            actionref(ViewDependencies_Promoted; ViewDependencies)
+            {
+            }
             actionref(ViewRecords_Promoted; ViewRecords)
             {
             }
@@ -152,6 +199,8 @@ page 50013 "Deletion Preview"
     }
 
     var
+        TempDetails: Record "Deletion Dependency Buffer" temporary;
+        Analyzed: Boolean;
         Total: BigInteger;
         SelectedTables: Integer;
         EmptyCount: Integer;
@@ -180,9 +229,12 @@ page 50013 "Deletion Preview"
 
     local procedure LoadPreview()
     var
+        Dependencies: Codeunit "Deletion Dependency Mgt.";
         Preview: Codeunit "Deletion Preview Mgt.";
     begin
         Preview.Build(Rec, Total, EmptyCount, BlockedCount);
+        if Analyzed then
+            Dependencies.Analyze(Rec, TempDetails);
         SelectedTables := Rec.Count();
         Rec.SetRange(Warning, true);
         WarningCount := Rec.Count();
@@ -197,6 +249,16 @@ page 50013 "Deletion Preview"
             Rec.SetRange(Blocked, true);
         if not Rec.FindFirst() then
             Clear(CanView);
+    end;
+
+    local procedure ShowDependencies()
+    var
+        Details: Page "Deletion Dependencies";
+    begin
+        if not Analyzed or (Rec."Table ID" <= 0) then
+            exit;
+        Details.SetTarget(TempDetails, Rec."Table ID", Rec."Table Name");
+        Details.RunModal();
     end;
 
     local procedure ShowRecords()
