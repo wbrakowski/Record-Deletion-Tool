@@ -24,6 +24,7 @@ permissionset 50000 "Record Deletion"
         codeunit "Environment Copy Anonymization" = X,
         codeunit "Record Anonymization Mgt." = X,
         codeunit "Record Deletion Mgt." = X,
+        codeunit "Record Deletion Upgrade" = X,
         codeunit "Table Backup Mgt." = X,
         page "Create Table Backup" = X,
         page "Record Anonymization Fields" = X,

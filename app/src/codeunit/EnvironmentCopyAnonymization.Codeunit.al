@@ -9,8 +9,8 @@ codeunit 50003 "Environment Copy Anonymization"
 {
     Permissions = tabledata "Record Anonymization Setup" = r;
 
-    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Environment Cleanup", 'OnClearCompanyConfig', '', false, false)]
-    local procedure AnonymizeOnClearCompanyConfig(CompanyName: Text; SourceEnv: Enum "Environment Type"; DestinationEnv: Enum "Environment Type")
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Environment Cleanup", OnClearCompanyConfig, '', false, false)]
+    local procedure "Environment Cleanup_OnClearCompanyConfig"(CompanyName: Text; DestinationEnv: Enum "Environment Type")
     begin
         RunIfEnabled(CompanyName, DestinationEnv);
     end;
@@ -31,7 +31,7 @@ codeunit 50003 "Environment Copy Anonymization"
         if not RecordAnonymizationSetup."Anonymize on Environment Copy" then
             exit(false);
 
-        RecordAnonymizationMgt.PerformAnonymization(CompanyNameToUse, true);
+        RecordAnonymizationMgt.PerformAnonymization(CompanyNameToUse);
         exit(true);
     end;
 }

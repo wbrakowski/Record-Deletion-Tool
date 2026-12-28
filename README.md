@@ -115,7 +115,7 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
    ![Record Anonymization Fields after Suggest Fields](images/AnonymizationFields.png)
 
-3. Click "Anonymize Records" and confirm. The run is refused in a production environment
+3. Click "Anonymize Records" and confirm. The run is refused in a production environment. All selected tables and their log entries share the transaction of the caller for this company. If the run fails before commit, the changes roll back. Correct the cause and restart the entire run. No resume token or secret is stored. Schedule large runs during a quiet period because locks and transaction log usage can grow until completion. This does not undo earlier successful runs or repair partial runs from older releases. The same behavior applies to each company during automatic sandbox cleanup.
 
    ![Anonymization actions](images/AnonymizationActions.png)
 
@@ -260,3 +260,6 @@ GitHub: https://github.com/wbrakowski/Record-Deletion-Tool
 
 Issues and pull requests are welcome! Please test thoroughly before submitting changes, including running the automated test suite in `test/` (see [Development & Testing](#development--testing)).
 
+## Upgrading to 1.2.0.0
+
+The upgrade migrates Anonymization Method 0 (Replacement Text) to 4 and Record Deletion Log Operation 0 (Deletion) to 2 in each company. Zero is now empty. Other numbers and field defaults are unchanged. Recompile dependent extensions and update numeric mappings before deployment. Use a data upgrade for existing installations.

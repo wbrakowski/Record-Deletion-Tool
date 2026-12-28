@@ -64,12 +64,15 @@ table 50004 "Record Anonymization Field"
         field(6; Method; Enum "Anonymization Method")
         {
             Caption = 'Method';
+            InitValue = "Replacement Text";
             ToolTip = 'Specifies how the value is replaced: by a replacement text, by a blank value, by an e-mail address at example.com or by digits of the same length.';
 
             trigger OnValidate()
             var
                 RecordAnonymizationMgt: Codeunit "Record Anonymization Mgt.";
             begin
+                if Method = Method::" " then
+                    Method := Method::"Replacement Text";
                 RecordAnonymizationMgt.CheckFieldAllowed("Table ID", "Field No.", Method);
             end;
         }
