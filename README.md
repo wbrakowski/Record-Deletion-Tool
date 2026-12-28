@@ -7,6 +7,25 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ## Key Features
 
+### Deletion profiles
+
+On **Record Deletion**, run **Insert/Update Tables** in the target company, then open **Profiles** on the action bar. Choose **Apply Profile** directly. Select a code to see the description and table count, choose **Replace Selection** or **Add to Selection**, then confirm with **OK**. **Cancel** leaves your marks unchanged. A profile stores table identities across companies. The checkboxes it updates belong to the current company and are shared by its users. Applying a profile never deletes business data. Check the marks again immediately before using a deletion action.
+
+| Starting profile | Suggested scope |
+| --- | --- |
+| GO-LIVE | All ten standard groups, including the groups below |
+| FINANCE | Finance and ledger tables |
+| SALES | Sales documents and history |
+| PURCHASE | Purchase documents and history |
+| INVENTORY | Inventory transactions |
+
+These are starting points. Review every table with the process owner. A profile does not check whether a group is sufficient for a go-live or whether dependent records will remain. Run **Check Table Relations** separately.
+
+- **Generate Profile** creates a fresh selection from one of the ten existing suggestion groups or from all groups. The generator skips temporary and non-normal tables. It does not change marks. Standard profiles are populated on installation and upgrade, preserving existing codes.
+- **Save as Profile** captures all checked tables, including those hidden by page filters. **Update Profile** replaces a profile for every company after confirmation. Open **Manage Profiles** for validation, import, export and editing. Use **Copy Profile** to keep an independent variant. Open the card to edit the description or add and remove lines.
+- **Validate** checks every table against the current installation and the company list. **Apply Profile** either replaces the full selection or adds the profile to it. Missing tables, protected tables and mismatched identities block application before marks change.
+- **Export JSON** includes only format version 1, code, description and table identities (ID, object name and owning app ID). **Import JSON** creates a new code. Existing codes are rejected. Missing tables are retained for review. Resolve unavailable lines before applying. Review externally supplied profiles before use.
+
 ### 🗑️ Bulk Record Deletion
 - Delete records from multiple tables simultaneously
 - Organized by functional areas (Finance, Sales, Purchase, Inventory, etc.)

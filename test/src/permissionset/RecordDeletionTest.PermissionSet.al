@@ -10,6 +10,7 @@ permissionset 60000 "Record Deletion Test"
         tabledata "Test Buffer" = RIMD,
         table "Test PK Target" = X,
         tabledata "Test PK Target" = RIMD,
+        codeunit "Deletion Profile Test" = X,
         codeunit "RDT Abort Anonymization" = X,
         codeunit "RDT Anonymization Rollback" = X,
         codeunit "RecordAnonymizationMgt Test" = X,

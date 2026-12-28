@@ -2,7 +2,14 @@
 
 All notable changes to the Record Deletion Tool are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.3.0.0] - Unreleased
+
+### Added
+
+- Added a Profiles action group on Record Deletion. Apply, save, update and generate profiles directly. The apply dialog previews the description and table count and offers replace or add.
+
+- Added shared deletion profiles, five starting profiles, a generator based on the existing ten suggestion groups, and JSON import and export.
+- Added validation before applying a selection, protection of both profile tables, and German and Spanish translations.
 
 ### Changed
 
@@ -20,6 +27,8 @@ All notable changes to the Record Deletion Tool are documented in this file. The
 ## [1.1.0.0] - 2026-12-01
 
 ### Added
+
+- Added a Profiles action group on Record Deletion. Apply, save, update and generate profiles directly. The apply dialog previews the description and table count and offers replace or add.
 
 - Record anonymization for sandboxes: the page **Record Anonymization Fields** (action **Anonymization** on the Record Deletion page) lists the fields whose values are replaced. **Suggest Fields** flags the name, address, contact, e-mail, phone and bank fields of customers, vendors, contacts, employees, customer and vendor bank accounts, ship-to and order addresses and of open, archived and posted sales and purchase documents. **Anonymize Records** replaces the values with the methods Replacement Text (`ANON-` plus a hash), Blank, E-Mail (hash plus `@example.com`) or Digits (same length). Within one run the same original value gets the same replacement in every table; the replacement is derived from a secret value per run and cannot be traced back. Only Text and Code fields outside the primary key are allowed, Code fields with a table relation can only be blanked. The run is refused in a Business Central online production environment, is committed per table and is logged per table in the Record Deletion Log with the operation Anonymization. Before the run the app warns about existing backups of the affected tables, after the run about change log entries that still hold the original values.
 - Automatic anonymization after an environment copy (Business Central online): the setup **Record Anonymization Setup** with the switch **Anonymize on Environment Copy**. The app subscribes to `OnClearCompanyConfig` of codeunit "Environment Cleanup" and anonymizes the new sandbox without user interaction; a copy to a production environment is never anonymized.

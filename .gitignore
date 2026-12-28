@@ -41,3 +41,6 @@ $RECYCLE.BIN/
 # End of https://www.gitignore.io/api/al,windows
 # Local BC Code Intelligence sessions and reports
 /.bc-workflows/
+
+# Generated AL translation template
+*.g.xlf
