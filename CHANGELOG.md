@@ -6,6 +6,14 @@ All notable changes to the Record Deletion Tool are documented in this file. The
 
 ### Changed
 
+- The upgrade migrates Anonymization Method 0 (Replacement Text) to 4 and Record Deletion Log Operation 0 (Deletion) to 2 in each company. Zero is now empty. Other numbers and field defaults are unchanged. Recompile dependent extensions and update numeric mappings before deployment. Use a data upgrade for existing installations.
+
+### Fixed
+
+- An interrupted anonymization rolls back changes and log entries for the whole run in the current company. Restart the run after correcting the error.
+
+### Changed
+
 - Validate version 2 JSON backups before import and restore. Keep legacy arrays readable and prompt for ambiguous decimal separators. Multi-line imports, large integers, durations, date formulas, closing dates and legacy option captions are supported.
 - Handle backup confirmations and messages in automated tests. Keep the original table and object IDs.
 

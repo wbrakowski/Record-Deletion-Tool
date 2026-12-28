@@ -7,7 +7,11 @@ enum 50003 "Record Deletion Log Operation"
 {
     Extensible = false;
 
-    value(0; Deletion)
+    value(0; " ")
+    {
+        Caption = ' ', Locked = true;
+    }
+    value(2; Deletion)
     {
         Caption = 'Deletion';
     }

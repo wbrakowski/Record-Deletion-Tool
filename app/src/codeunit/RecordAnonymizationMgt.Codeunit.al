@@ -73,15 +73,16 @@ codeunit 50002 "Record Anonymization Mgt."
             exit;
 
         RunStartedAt := CurrentDateTime();
-        PerformAnonymization(CompanyName(), true);
+        PerformAnonymization(CompanyName());
 
         Message(RecordsAnonymizedMsg, TableIDs.Count());
         WarnAboutChangeLogEntries(TableIDs, RunStartedAt);
     end;
 
     // internal (not local) so the test app and the environment copy subscriber can run it without the confirm dialogs.
-    // CommitPerTable keeps the already anonymized tables when a later table fails; tests pass false.
-    internal procedure PerformAnonymization(CompanyNameToUse: Text; CommitPerTable: Boolean)
+    // Keep every table and its log in the caller's transaction. Propagate failures to roll back the run.
+    [CommitBehavior(CommitBehavior::Error)]
+    internal procedure PerformAnonymization(CompanyNameToUse: Text)
     var
         TempRecordAnonymizationField: Record "Record Anonymization Field" temporary;
         UpdateDialog: Dialog;
@@ -99,17 +100,18 @@ codeunit 50002 "Record Anonymization Mgt."
             exit;
 
         NewRunSalt();
-        UpdateDialog.Open(AnonymizingRecordsTxt);
+        if GuiAllowed() then
+            UpdateDialog.Open(AnonymizingRecordsTxt);
 
         foreach TableID in TableIDs do begin
-            UpdateDialog.Update(1, Format(TableID));
+            if GuiAllowed() then
+                UpdateDialog.Update(1, Format(TableID));
             NoOfRecords := AnonymizeTable(CompanyNameToUse, TableID, TempRecordAnonymizationField, UpdateDialog);
             RecordDeletionMgt.InsertDeletionLog(TableID, NoOfRecords, false, Enum::"Record Deletion Log Operation"::Anonymization, CompanyNameToUse);
-            if CommitPerTable then
-                Commit();
         end;
 
-        UpdateDialog.Close();
+        if GuiAllowed() then
+            UpdateDialog.Close();
     end;
 
     local procedure AnonymizeTable(CompanyNameToUse: Text; TableID: Integer; var TempRecordAnonymizationField: Record "Record Anonymization Field" temporary; var UpdateDialog: Dialog): Integer
@@ -125,7 +127,7 @@ codeunit 50002 "Record Anonymization Mgt."
         if RecordRef.FindSet(true) then
             repeat
                 ProcessedCount += 1;
-                if ProcessedCount mod 100 = 0 then
+                if GuiAllowed() and (ProcessedCount mod 100 = 0) then
                     UpdateDialog.Update(2, Format(ProcessedCount));
                 if AnonymizeRecord(RecordRef, TempRecordAnonymizationField) then begin
                     RecordRef.Modify(false);
@@ -170,7 +172,7 @@ codeunit 50002 "Record Anonymization Mgt."
 
         Hash := GetHash(OriginalValue);
         case Method of
-            Method::"Replacement Text":
+            Method::" ", Method::"Replacement Text":
                 NewValue := BuildReplacementText(Hash, MaxLength);
             Method::"E-Mail":
                 NewValue := BuildEmail(Hash, MaxLength);
@@ -192,10 +194,9 @@ codeunit 50002 "Record Anonymization Mgt."
     local procedure GetHash(OriginalValue: Text): Text
     var
         CryptographyManagement: Codeunit "Cryptography Management";
-        HashAlgorithmType: Option MD5,SHA1,SHA256,SHA384,SHA512;
     begin
         // Case-insensitive so that e.g. Name and Search Name of the same customer still match after the run
-        exit(UpperCase(CryptographyManagement.GenerateHash(RunSalt + UpperCase(OriginalValue), HashAlgorithmType::SHA256)));
+        exit(UpperCase(CryptographyManagement.GenerateHash(RunSalt + UpperCase(OriginalValue), Enum::"Hash Algorithm"::SHA256.AsInteger())));
     end;
 
     local procedure BuildReplacementText(Hash: Text; MaxLength: Integer): Text

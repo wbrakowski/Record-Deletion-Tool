@@ -69,6 +69,7 @@ table 50003 "Record Deletion Log"
         field(9; Operation; Enum "Record Deletion Log Operation")
         {
             Caption = 'Operation';
+            InitValue = Deletion;
             Editable = false;
             ToolTip = 'Specifies whether the records were deleted or anonymized.';
         }
