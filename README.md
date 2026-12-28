@@ -7,6 +7,12 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 ## Key Features
 
+### Preview deletion
+
+On **Record Deletion**, choose **Preview Deletion** beside the delete actions. The preview includes every marked table in the current company, even rows hidden by page filters. It does not change marks, create backups, log deletions or execute delete triggers.
+
+**Visible Records** totals the records you can read. A blank count indicates a protected or unavailable table. **Ready** confirms a successful count only. Permissions, security filters, concurrent edits and trigger effects can change what a deletion affects. Choose **Show Issues** to toggle the problem filter, **View Records** to inspect a readable table or **Refresh Preview** to reload all marks and counts. Close the preview to return to the original selection and review it before deleting.
+
 ### Deletion profiles
 
 On **Record Deletion**, run **Insert/Update Tables** in the target company, then open **Profiles** on the action bar. Choose **Apply Profile** directly. Select a code to see the description and table count, choose **Replace Selection** or **Add to Selection**, then confirm with **OK**. **Cancel** leaves your marks unchanged. A profile stores table identities across companies. The checkboxes it updates belong to the current company and are shared by its users. Applying a profile never deletes business data. Check the marks again immediately before using a deletion action.

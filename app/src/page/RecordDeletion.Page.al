@@ -169,6 +169,17 @@ page 50000 "Record Deletion"
                     RecordDeletionMgt.ClearRecordsToDelete();
                 end;
             }
+            action(PreviewDeletion)
+            {
+                Caption = 'Preview Deletion';
+                Image = View;
+                ToolTip = 'Counts records in all marked tables without deleting data or running triggers.';
+
+                trigger OnAction()
+                begin
+                    Page.RunModal(Page::"Deletion Preview");
+                end;
+            }
             action(DeleteRecords)
             {
                 Caption = 'Delete Records (no trigger!)';
@@ -285,6 +296,9 @@ page 50000 "Record Deletion"
                 Caption = 'Deletion';
 
                 actionref(ClearRecords_Promoted; ClearRecords)
+                {
+                }
+                actionref(PreviewDeletion_Promoted; PreviewDeletion)
                 {
                 }
                 actionref(DeleteRecords_Promoted; DeleteRecords)
