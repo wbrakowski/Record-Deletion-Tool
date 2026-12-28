@@ -1,0 +1,1724 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="de-DE" original="Record-Deletion-Tool">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1094710409 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Profile</source><target>Löschprofil</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Method 804474859 - NamedType 430254759" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy the profile to use a different code.</source><target>Kopieren Sie das Profil, um einen anderen Code zu verwenden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Method OnRename - NamedType RenameErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique profile code shared by all companies.</source><target>Gibt den eindeutigen, mandantenübergreifenden Profilcode an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source><target>Code</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the purpose of this selection.</source><target>Gibt den Zweck dieser Auswahl an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 666729213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many tables the profile selects.</source><target>Gibt an, wie viele Tabellen das Profil auswählt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field No. of Tables - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094710409 - Field 666729213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Tables</source><target>Anzahl Tabellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile - Field No. of Tables - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Profile Line</source><target>Löschprofilzeile</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Method 3198910548 - NamedType 3177803720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 (%2) is missing, protected or belongs to a different object. Check the profile.</source><target>Tabelle %1 (%2) fehlt, ist geschützt oder gehört zu einem anderen Objekt. Prüfen Sie das Profil.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID, %2 = name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Method CheckIdentity - NamedType InvalidErr</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 2766253784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application that owns the table.</source><target>Gibt die App an, zu der die Tabelle gehört.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field App ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 2766253784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source><target>App-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field App ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3498366530 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the profile that includes this table.</source><target>Gibt das Profil an, das diese Tabelle enthält.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Profile Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3498366530 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profile Code</source><target>Profilcode</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Profile Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the table to mark when applying this profile.</source><target>Gibt die Tabelle an, die beim Anwenden markiert wird.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the original object name, checked again before applying.</source><target>Gibt den ursprünglichen Objektnamen an, der vor dem Anwenden erneut geprüft wird.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Table Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3507161395 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Deletion Profile Line - Field Table Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Anonymization Field</source><target>Datensatz-Anonymisierungsfeld</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 1429622920 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the field is included in the next anonymization run.</source><target>Gibt an, ob das Feld in den nächsten Anonymisierungslauf einbezogen wird.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Anonymize - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 1429622920 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymize</source><target>Anonymisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Anonymize - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3070320983 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the field whose value is replaced.</source><target>Gibt den Namen des Feldes an, dessen Wert ersetzt wird.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Field Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3070320983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Name</source><target>Feldname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3531868071 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the field whose value is replaced. Only Text and Code fields outside the primary key are allowed.</source><target>Gibt die Nummer des Feldes an, dessen Wert ersetzt wird. Es sind nur Text- und Code-Felder außerhalb des Primärschlüssels zulässig.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Field No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3531868071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field No.</source><target>Feldnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 4132733409 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how the value is replaced: by a replacement text, by a blank value, by an e-mail address at example.com or by digits of the same length.</source><target>Gibt an, wie der Wert ersetzt wird: durch einen Ersatztext, durch einen leeren Wert, durch eine E-Mail-Adresse bei example.com oder durch Ziffern gleicher Länge.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Method - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 4132733409 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Method</source><target>Methode</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Method - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the table that contains the field.</source><target>Gibt die ID der Tabelle an, die das Feld enthält.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the table that contains the field.</source><target>Gibt den Namen der Tabelle an, die das Feld enthält.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Table Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2366184949 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Field - Field Table Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2613827218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Anonymization Setup</source><target>Einrichtung der Datensatzanonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2613827218 - Field 655546183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the flagged fields are anonymized automatically when this environment is copied to a sandbox. The run happens in the new sandbox without user interaction.</source><target>Anonymisiert die markierten Felder nach einer Kopie in eine Sandbox automatisch in der neuen Sandbox.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Setup - Field Anonymize on Environment Copy - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2613827218 - Field 655546183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymize on Environment Copy</source><target>Bei Umgebungskopie anonymisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Setup - Field Anonymize on Environment Copy - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2613827218 - Field 1663593181 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the primary key of the setup record.</source><target>Gibt den Primärschlüssel der Einrichtung an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Setup - Field Primary Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2613827218 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source><target>Primärschlüssel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Anonymization Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion</source><target>Datensatz-Löschung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3133801257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the company name.</source><target>Gibt den Mandantennamen an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Company - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3133801257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company</source><target>Mandant</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Company - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 2558632233 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether records should be deleted for this table.</source><target>Gibt an, ob die Datensätze dieser Tabelle gelöscht werden sollen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Delete Records - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 2558632233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Records</source><target>Datensätze löschen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Delete Records - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 859139943 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of table relation errors for this table.</source><target>Gibt die Anzahl der Beziehungsfehler dieser Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field No. of Table Relation Errors - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 859139943 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Table Relation Errors</source><target>Anzahl Fehler Tabellenrelationen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field No. of Table Relation Errors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the table.</source><target>Gibt die ID der Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the table.</source><target>Gibt den Namen der Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Table Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3025933651 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion - Field Table Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion Log</source><target>Löschprotokoll</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3997336476 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the company in which the records were deleted or anonymized.</source><target>Gibt den Mandanten an, in dem die Datensätze gelöscht wurden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Company Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3997336476 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Name</source><target>Mandantenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Company Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3134887175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the records were deleted or anonymized.</source><target>Gibt an, wann die Datensätze gelöscht oder anonymisiert wurden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Deletion Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3134887175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Date Time</source><target>Löschzeitpunkt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Deletion Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the entry number of the log entry.</source><target>Gibt die laufende Nummer des Protokolleintrags an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source><target>Eintragsnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 2065755396 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of records that were deleted or anonymized.</source><target>Gibt die Anzahl gelöschter oder anonymisierter Datensätze an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field No. of Records - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 2065755396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Records</source><target>Anzahl Datensätze</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field No. of Records - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3108107879 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the records were deleted or anonymized.</source><target>Gibt an, ob die Datensätze gelöscht oder anonymisiert wurden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Operation - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3108107879 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation</source><target>Vorgang</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Operation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 1810892235 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the table triggers were executed. An anonymization never runs triggers.</source><target>Gibt an, ob Tabellentrigger ausgeführt wurden. Bei der Anonymisierung werden keine Trigger ausgeführt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Run Trigger - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 1810892235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run Trigger</source><target>Trigger ausführen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Run Trigger - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the table whose records were deleted or anonymized.</source><target>Gibt die ID der Tabelle an, deren Datensätze gelöscht oder anonymisiert wurden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the table whose records were deleted or anonymized.</source><target>Gibt den Namen der Tabelle an, deren Datensätze gelöscht oder anonymisiert wurden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Table Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field Table Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who deleted or anonymized the records.</source><target>Gibt an, wer die Datensätze gelöscht oder anonymisiert hat.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2913562471 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source><target>Benutzer-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Log - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion Rel. Error</source><target>Datensatzlöschung Relationsfehler</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Entry No.</source><target>Gibt die Zeilennummer an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source><target>Eintragsnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 2248886284 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the error text if an error occured.</source><target>Gibt den Fehlertext an, wenn ein Fehler aufgetreten ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Error - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 2248886284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error</source><target>Fehler</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3070320983 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Field Name.</source><target>Gibt den Feldnamen an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Field Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3070320983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Name</source><target>Feldname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3531868071 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Field No.</source><target>Gibt die Feldnummer an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Field No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3531868071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field No.</source><target>Feldnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Table ID.</source><target>Gibt die Tabellen-ID an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3576430184 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Record Deletion Rel. Error - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Backup</source><target>Tabellen-Backup</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 652518866 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Data</source><target>Backup-Daten</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Data - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1373108233 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the backup was created.</source><target>Gibt an, wann das Backup erstellt wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1373108233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Date Time</source><target>Backup-Datum Uhrzeit</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3437146413 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the size of the backup in kilobytes.</source><target>Gibt die Größe des Backups in Kilobyte an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Size (KB) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3437146413 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Size (KB)</source><target>Backup-Größe (KB)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Size (KB) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1911835018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of backup. Snapshot and Full Backup are currently stored in the same JSON format as JSON Export.</source><target>Gibt die Sicherungsart an. Momentaufnahmen und Vollsicherungen nutzen dasselbe JSON-Format wie der JSON-Export.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1911835018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Type</source><target>Backup-Typ</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Backup Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3997336476 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the company name where the backup was created.</source><target>Gibt den Mandantennamen an, in dem das Backup erstellt wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Company Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3997336476 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Name</source><target>Mandantenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Company Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the backup.</source><target>Gibt eine Beschreibung des Backups an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the entry number of the backup.</source><target>Gibt die Eintragsnummer des Backups an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source><target>Eintragsnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 804481195 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the file name for the backup.</source><target>Gibt den Dateinamen für das Backup an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field File Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 804481195 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>File Name</source><target>Dateiname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field File Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2844126439 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the filter that was applied when creating the backup.</source><target>Gibt den Filter an, der beim Erstellen des Backups angewendet wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Filter View - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2844126439 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter View</source><target>Filteransicht</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Filter View - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2065755396 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of records in the backup.</source><target>Gibt die Anzahl der Datensätze im Backup an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field No. of Records - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2065755396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Records</source><target>Anzahl Datensätze</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field No. of Records - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3156524383 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how the backup was created.</source><target>Gibt an, wie das Backup erstellt wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Operation Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3156524383 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation Type</source><target>Vorgangstyp</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Operation Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 536005243 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the backup was restored.</source><target>Gibt an, wann das Backup wiederhergestellt wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Restore Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 536005243 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore Date Time</source><target>Wiederherstellungsdatum Uhrzeit</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Restore Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1575185104 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the backup has been restored.</source><target>Gibt an, ob das Backup wiederhergestellt wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Restored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 1575185104 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restored</source><target>Wiederhergestellt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Restored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3726085865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Snapshot Table ID</source><target>Snapshot-Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Snapshot Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the table ID of the backup.</source><target>Gibt die Tabellen-ID des Backups an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3808951907 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the table name of the backup.</source><target>Gibt den Tabellennamen des Backups an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Table Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 3808951907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field Table Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the backup.</source><target>Gibt an, wer das Backup erstellt hat.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 971614588 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source><target>Benutzer-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Table Backup - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3448541449 - NamedType 3177803720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid deletion profile. Check the format version, profile code, table identities and duplicate IDs.</source><target>Ungültiges Löschprofil. Prüfen Sie Formatversion, Profilcode, Tabellenzuordnung und doppelte IDs.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Profile JSON - NamedType InvalidErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3448541449 - NamedType 2049650529" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Protected table %1 cannot be imported.</source><target>Die geschützte Tabelle %1 kann nicht importiert werden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Profile JSON - NamedType ProtectedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2651205793 - NamedType 3777985252" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select at least one table.</source><target>Wählen Sie mindestens eine Tabelle aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Profile Mgt. - NamedType EmptyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2651205793 - NamedType 1830439019" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 is not in this company's list. Run Insert/Update Tables first.</source><target>Tabelle %1 fehlt in diesem Mandanten. Führen Sie zuerst „Tabellen einfügen/aktualisieren“ aus.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Profile Mgt. - NamedType MissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2651205793 - Method 226815333 - NamedType 3529219039" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profile %1 already exists. Choose another code.</source><target>Profil %1 ist bereits vorhanden. Wählen Sie einen anderen Code.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Deletion Profile Mgt. - Method CreateHeader - NamedType ExistsErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1990780110 - NamedType 2238464984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymize the flagged fields in %1 table(s)?\\The original values are overwritten and cannot be restored.</source><target>Möchten Sie die gekennzeichneten Felder in %1 Tabelle(n) anonymisieren?\\Die ursprünglichen Werte werden überschrieben und können nicht wiederhergestellt werden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method AnonymizeRecords - NamedType AnonymizeRecordsQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1990780110 - NamedType 1653498413" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No field is flagged for anonymization.</source><target>Kein Feld ist zur Anonymisierung markiert.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method AnonymizeRecords - NamedType NoFieldsFlaggedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1990780110 - NamedType 2537747969" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Records in %1 table(s) were anonymized.</source><target>Die Datensätze in %1 Tabelle(n) wurden anonymisiert.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method AnonymizeRecords - NamedType RecordsAnonymizedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 2920405936 - NamedType 1037243000" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field %1 does not exist in table %2.</source><target>Feld %1 ist in Tabelle %2 nicht vorhanden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Field No., %2 = Table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method CheckFieldAllowed - NamedType FieldNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 2920405936 - NamedType 3628882766" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field %1 of table %2 cannot be anonymized: %3</source><target>Feld %1 der Tabelle %2 kann nicht anonymisiert werden: %3</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Field Caption, %2 = Table Name, %3 = reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method CheckFieldAllowed - NamedType FieldNotAllowedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1202140396 - NamedType 4141105003" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 %2 belongs to the Record Deletion Tool or to the system and cannot be anonymized.</source><target>Tabelle %1 %2 gehört zum Record Deletion Tool oder zum System und kann nicht anonymisiert werden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method CheckTableAllowed - NamedType ProtectedTableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1202140396 - NamedType 2877128895" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 %2 cannot be anonymized because it is not a normal table.</source><target>Tabelle %1 %2 kann nicht anonymisiert werden, da es sich nicht um eine normale Tabelle handelt.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method CheckTableAllowed - NamedType NotNormalTableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 3829290360 - NamedType 1830527516" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backups with the original data exist for the following table(s):\\%1\\The anonymization does not change these backups, so the original values remain readable there.\\Do you want to continue?</source><target>Für die folgende(n) Tabelle(n) sind Backups mit den Originaldaten vorhanden:\\%1\\Die Anonymisierung ändert diese Backups nicht, sodass die ursprünglichen Werte dort weiterhin lesbar bleiben.\\Möchten Sie fortfahren?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Comma-separated list of tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method ConfirmExistingBackups - NamedType BackupsExistQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 864757273 - NamedType 2505506156" size-unit="char" translate="yes" xml:space="preserve">
+          <source>only fields of type Text or Code can be anonymized.</source><target>nur Felder vom Typ Text oder Code können anonymisiert werden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method GetFieldRejectionReason - NamedType NotTextOrCodeTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 864757273 - NamedType 3566469864" size-unit="char" translate="yes" xml:space="preserve">
+          <source>only normal fields can be anonymized, no FlowFields or FlowFilters.</source><target>nur normale Felder können anonymisiert werden, keine FlowFields oder FlowFilter.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method GetFieldRejectionReason - NamedType NotNormalFieldTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 864757273 - NamedType 3451904933" size-unit="char" translate="yes" xml:space="preserve">
+          <source>the field is obsolete.</source><target>das Feld ist veraltet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method GetFieldRejectionReason - NamedType ObsoleteFieldTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 864757273 - NamedType 728038291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>the field is part of the primary key.</source><target>das Feld ist Teil des Primärschlüssels.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method GetFieldRejectionReason - NamedType PrimaryKeyFieldTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 864757273 - NamedType 3755024552" size-unit="char" translate="yes" xml:space="preserve">
+          <source>a Code field with a table relation can only be blanked. Use the method Blank.</source><target>ein Code-Feld mit einer Tabellenrelation kann nur geleert werden. Verwenden Sie die Methode Leeren.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method GetFieldRejectionReason - NamedType RelationFieldTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 372958983 - NamedType 3834714129" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymizing Records!\Table: #1#######\Records: #2##########</source><target>Datensätze werden anonymisiert\Tabelle: #1#######\Datensätze: #2##########</target>
+          <note from="Developer" annotates="general" priority="2">#1 = Table ID, #2 = number of processed records</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method PerformAnonymization - NamedType AnonymizingRecordsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 1961721967 - NamedType 1019409788" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 fields to anonymize were suggested.</source><target>Es wurden %1 zu anonymisierende Felder vorgeschlagen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of suggested fields</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method SuggestFields - NamedType FieldsWereSuggestedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 41486611 - Method 603289161 - NamedType 1666633354" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The change log recorded the anonymized changes, so the original values are still stored in the Change Log Entry table.\\Use the Record Deletion page to delete that table if the change log is not needed in this environment.</source><target>Die ursprünglichen Werte stehen weiterhin in den Änderungsprotokollposten.\\Falls das Protokoll hier nicht benötigt wird, können Sie die Einträge über die Datensatzlöschung löschen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Anonymization Mgt. - Method WarnAboutChangeLogEntries - NamedType ChangeLogHoldsOriginalValuesMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 215802580 - NamedType 2982774460" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 %2</source><target>%1 %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method AddToAffectedTablesText - NamedType TableEntryLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 20380976 - NamedType 4017732072" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to create a backup before deleting records?\\This is highly recommended to allow restoration if needed.</source><target>Vor dem Löschen eine Sicherung erstellen?\\Dies wird für eine mögliche Wiederherstellung dringend empfohlen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method AskForBackup - NamedType CreateBackupQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 28078931 - NamedType 1693132892" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The following table(s) belong to the Record Deletion Tool or to the system and cannot be deleted:\\%1\\Clear the Delete Records flag for them first.</source><target>Diese Tabellen gehören zum System oder zum Record Deletion Tool und sind geschützt:\\%1\\Entfernen Sie die Löschmarkierung.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Comma-separated list of protected tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CheckFlaggedTablesAreDeletable - NamedType ProtectedTablesFlaggedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 938516767 - NamedType 186126421" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Records cannot be deleted or anonymized in a production environment. Use a sandbox environment instead.</source><target>In Produktionsumgebungen dürfen Datensätze weder gelöscht noch anonymisiert werden. Verwenden Sie eine Sandbox.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CheckNotProductionEnvironment - NamedType ProductionEnvironmentErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 3295197148 - NamedType 1761793071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 =&gt; %2 = '%3' does not exist in the '%4' table</source><target>%1 =&gt; %2 = '%3' ist in Tabelle '%4' nicht vorhanden</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Source Table Name, %2 = Source Field Name, %3 = Field Value, %4 = Target Table Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CheckRelationExists - NamedType NotExistsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 2095919535 - NamedType 877858973" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checking Relations Between Records!\Table: #1#######\Name: #2##################\Progress: #3##########</source><target>Beziehungen werden geprüft\Tabelle: #1#######\Name: #2##################\Fortschritt: #3##########</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Name, %3 = Progress percentage</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CheckTableRelations - NamedType CheckingRelationsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 2095919535 - NamedType 2478991407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Table Relations?</source><target>Tabellenbeziehungen prüfen?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CheckTableRelations - NamedType CheckRelationsQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 2261464946 - NamedType 1008316793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The following table(s) contain field type(s) that cannot be backed up (e.g. BLOB, Media, RecordID); those fields will be skipped and cannot be restored:\\%1\\Do you want to continue?</source><target>Diese Tabellen enthalten nicht sicherbare Felder (z. B. BLOB, Media, RecordID). Sie werden übersprungen und können nicht wiederhergestellt werden:\\%1\\Fortfahren?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Comma-separated list of affected tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method ConfirmBackupForFlaggedTablesWithUnsupportedFields - NamedType TablesContainUnsupportedFieldsQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 1361802906 - NamedType 669701587" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Records with RunTrigger = false?</source><target>Datensätze mit RunTrigger = false löschen?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method ConfirmDeletion - NamedType DeleteRecordsQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 1361802906 - NamedType 112044149" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Records with RunTrigger = true?</source><target>Datensätze mit RunTrigger = true löschen?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method ConfirmDeletion - NamedType DeleteRecordsWithTriggerQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 3705713658 - NamedType 4127255929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creating Backup!\Table: #1#######</source><target>Sicherung wird erstellt\Tabelle: #1#######</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CreateBackupsForDeletion - NamedType CreatingBackupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 3705713658 - NamedType 2237849396" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup before deletion (RunTrigger=%1)</source><target>Sicherung vor Löschung (RunTrigger=%1)</target>
+          <note from="Developer" annotates="general" priority="2">%1 = RunTrigger value</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method CreateBackupsForDeletion - NamedType BackupDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 1647990127 - NamedType 1617397918" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deleting Records!\Table: #1#######</source><target>Datensätze werden gelöscht\Tabelle: #1#######</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method PerformDeletion - NamedType DeletingRecordsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 542369812 - NamedType 1104668713" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 records to delete were suggested.</source><target>%1 Datensätze wurden zum Löschen vorgeschlagen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of suggested records</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method SuggestRecordsToDelete - NamedType RecordsWereSuggestedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 961918907 - Method 1419025072 - NamedType 2880885934" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 unlicensed partner or custom records were suggested.</source><target>%1 nicht lizenzierte Partner- oder benutzerdefinierte Datensätze wurden vorgeschlagen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 number of unlicensed records</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Record Deletion Mgt. - Method SuggestUnlicensedPartnerOrCustomRecordsToDelete - NamedType RecordsSuggestedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 153647245" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 records have been restored to table %2.</source><target>%1 Datensätze wurden in Tabelle %2 wiederhergestellt.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = No. of Records, %2 = Table Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType BackupRestoredMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 862616902" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Backup</source><target>Backup exportieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType ExportBackupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 3014721114" size-unit="char" translate="yes" xml:space="preserve">
+          <source>JSON Files (*.json)|*.json|All Files (*.*)|*.*</source><target>JSON-Dateien (*.json)|*.json|Alle Dateien (*.*)|*.*</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType FileFilterTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 3095777709" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Backup</source><target>Backup importieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType ImportBackupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 3338280784" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imported from file: %1</source><target>Importiert aus Datei: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = File Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType ImportedFromFileTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 2677121081" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 records were imported from file %2.</source><target>%1 Datensätze wurden aus Datei %2 importiert.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Record Count, %2 = File Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType ImportSuccessMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 4228781672" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The backup data contains invalid JSON format.</source><target>Die Backup-Daten enthalten ein ungültiges JSON-Format.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType InvalidJSONErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 1895670638" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No backup data found for this entry.</source><target>Für diesen Eintrag wurden keine Backup-Daten gefunden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType NoBackupDataErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - NamedType 3138905710" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Entry No.: %1\\Data Preview (first 1000 chars):\\%2</source><target>Sicherung Nr. %1\\Vorschau (erste 1000 Zeichen):\\%2</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Entry No., %2 = JSON Preview</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - NamedType ViewBackupDataMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 1057921455 - NamedType 3720241846" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record %1 is missing the primary key field %2.</source><target>Im Datensatz %1 fehlt das Primärschlüsselfeld %2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Record number, %2 = Field name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method CheckPrimaryKey - NamedType KeyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3719586023 - NamedType 3326744153" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record %1 contains field %2, which cannot be restored in the selected table.</source><target>Datensatz %1 enthält das Feld %2, das in der ausgewählten Tabelle nicht wiederhergestellt werden kann.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Record number, %2 = Field name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method CheckRowFields - NamedType UnknownFieldErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 2296618969 - NamedType 993205865" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record %1 must be a JSON object.</source><target>Datensatz %1 muss ein JSON-Objekt sein.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Record number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method CheckRows - NamedType RowErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 1977193927 - NamedType 1137750012" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record %1 contains an invalid value for field %2.</source><target>Datensatz %1 enthält einen ungültigen Wert für Feld %2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Record number, %2 = Field name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method CheckValue - NamedType BadFieldErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 2198463004 - NamedType 2454178366" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel,Point as decimal separator,Comma as decimal separator</source><target>Abbrechen,Punkt als Dezimaltrennzeichen,Komma als Dezimaltrennzeichen</target>
+          <note from="Developer" annotates="general" priority="2">Keep exactly three comma-separated items.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ChooseSeparator - NamedType ChoicesLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 2198463004 - NamedType 1796981176" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The legacy value %1 in field %2 is ambiguous. Which decimal separator was used for this backup?</source><target>Der Wert %1 im Feld %2 ist mehrdeutig. Welches Dezimaltrennzeichen wurde für diese Sicherung verwendet?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Decimal value, %2 = Field name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ChooseSeparator - NamedType QuestionLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 2198463004 - NamedType 4148992451" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore stopped. Specify the decimal separator for the legacy backup.</source><target>Wiederherstellung abgebrochen. Geben Sie das Dezimaltrennzeichen der alten Sicherung an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ChooseSeparator - NamedType AmbiguousErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 4276745344 - NamedType 1837596097" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table %1 %2 contains field type(s) that cannot be backed up (e.g. BLOB, Media, RecordID) and will be skipped during backup and cannot be restored.\\Do you want to continue?</source><target>Tabelle %1 %2 enthält nicht sicherbare Felder (z. B. BLOB, Media, RecordID). Sie werden übersprungen und können nicht wiederhergestellt werden.\\Fortfahren?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ConfirmBackupWithBlobFields - NamedType TableContainsUnsupportedFieldsQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3463787780 - NamedType 4077275319" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value '%1' cannot be converted for the field '%2'.</source><target>Der Wert '%1' kann für das Feld '%2' nicht umgewandelt werden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Value from the backup, %2 = Field Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ErrorInvalidFieldValue - NamedType InvalidFieldValueErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3304058875 - NamedType 1845236427" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup_Table_%1_%2_%3.json</source><target>Backup_Tabelle_%1_%2_%3.json</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = Table Name, %3 = DateTime</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method GetBackupFileName - NamedType FileNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3808914001 - NamedType 4127255929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creating Backup...\\Table ID: #1######\\Records: #2######\\Status: #3##################</source><target>Backup wird erstellt...\\Tabellen-ID: #1######\\Datensätze: #2######\\Status: #3##################</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Table ID, %2 = No. of Records, %3 = Status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method OpenBackupProgressDialog - NamedType CreatingBackupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 512619660 - NamedType 3953340345" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unsupported or missing backup format version. Expected version 2.</source><target>Nicht unterstützte oder fehlende Sicherungsformatversion. Version 2 wird erwartet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ReadVersionedRows - NamedType VersionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 512619660 - NamedType 1439172077" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The backup does not match the selected table %1.</source><target>Die Sicherung passt nicht zur ausgewählten Tabelle %1.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Target table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ReadVersionedRows - NamedType TableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 512619660 - NamedType 1377788994" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The backup record count is missing or does not match the data.</source><target>Die Anzahl der Datensätze fehlt oder stimmt nicht mit den Sicherungsdaten überein.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ReadVersionedRows - NamedType CountErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 116217714 - NamedType 1118926904" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to restore %1 records to table %2? This will INSERT the backed up records.\\Warning: This may create duplicate records if they still exist!</source><target>%1 Datensätze in Tabelle %2 wiederherstellen? Die gesicherten Datensätze werden EINGEFÜGT.\\Warnung: Noch vorhandene Datensätze können zu Duplikaten führen!</target>
+          <note from="Developer" annotates="general" priority="2">%1 = No. of Records, %2 = Table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method RestoreBackup - NamedType RestoreConfirmQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3277926914 - NamedType 3518696711" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restoring records...\\Processed: #1######\\Inserted: #2######\\Failed: #3######</source><target>Stelle Datensätze wieder her...\\Verarbeitet: #1######\\Eingefügt: #2######\\Fehlgeschlagen: #3######</target>
+          <note from="Developer" annotates="general" priority="2">#1 = Processed count, #2 = Inserted count, #3 = Failed count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method RestoreFromJSON - NamedType RestoringTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 3277926914 - NamedType 1279447821" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No records found in backup data.</source><target>Keine Datensätze in den Backup-Daten gefunden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method RestoreFromJSON - NamedType NoRecordsInBackupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 2912614604 - NamedType 1057755720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing record %1 of %2...</source><target>Verarbeite Datensatz %1 von %2...</target>
+          <note from="Developer" annotates="general" priority="2">DEU="Verarbeite Datensatz %1 von %2...",ESP="Procesando registro %1 de %2...",PLACEHOLDER="%1 = Current record number, %2 = Total records"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method UpdateProgressIfNeeded - NamedType ProcessingRecordLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 1306569953 - NamedType 2252885004" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No records could be inserted. All %1 attempts failed.</source><target>Es konnten keine Datensätze eingefügt werden. Alle %1 Versuche sind fehlgeschlagen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Number of failed attempts</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ValidateRestoreResult - NamedType AllInsertFailedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 555356780 - Method 1306569953 - NamedType 3358192062" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restored %1 of %2 records. %3 records failed to insert (possibly due to duplicates or validation errors).</source><target>%1 von %2 Datensätzen wiederhergestellt. %3 Datensätze konnten nicht eingefügt werden (möglicherweise aufgrund von Duplikaten oder Validierungsfehlern).</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Inserted count, %2 = Total count, %3 = Failed count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Table Backup Mgt. - Method ValidateRestoreResult - NamedType PartialRestoreMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Deletion Profile</source><target>Löschprofil anwenden</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - NamedType 3744809383" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a deletion profile.</source><target>Wählen Sie ein Löschprofil aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - NamedType SelectErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 748389113 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether to replace or extend the marked tables in this company. Neither option deletes records.</source><target>Gibt an, ob die Markierungen in diesem Mandanten ersetzt oder ergänzt werden. Es werden keine Datensätze gelöscht.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control ApplyMode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 748389113 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Mode</source><target>Anwendungsmodus</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control ApplyMode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the selected profile.</source><target>Gibt die Beschreibung des ausgewählten Profils an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 670040818 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the shared profile to apply to the current company.</source><target>Gibt das gemeinsame Profil für den aktuellen Mandanten an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control ProfileCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 670040818 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profile Code</source><target>Profilcode</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control ProfileCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 2834750015 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many tables the profile contains.</source><target>Gibt an, wie viele Tabellen das Profil enthält.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control TableCount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2996294253 - Control 2834750015 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Tables</source><target>Anzahl Tabellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Apply Deletion Profile - Control TableCount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Table Backup</source><target>Tabellen-Backup erstellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Method 4177352842 - NamedType 1556380518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup created successfully. Entry No.: %1</source><target>Sicherung erstellt. Lfd. Nr. %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Entry No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Method OnQueryClosePage - NamedType SuccessMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Method 4177352842 - NamedType 2622681021" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please select a table.</source><target>Wählen Sie eine Tabelle aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Method OnQueryClosePage - NamedType TableSelectionErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Method 4177352842 - NamedType 3308047891" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use Filter is enabled but no filter is set. Set a filter or disable Use Filter.</source><target>Filter aktiv, aber nicht gesetzt. Setzen Sie einen Filter oder deaktivieren Sie die Option.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Method OnQueryClosePage - NamedType FilterMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Method 1196596036 - NamedType 1473800271" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please select a table first.</source><target>Wählen Sie zuerst eine Tabelle aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Method SelectFilter - NamedType SelectTableFirstMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Options</source><target>Backup-Optionen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 4191215792 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of backup to create. Snapshot and Full Backup are currently stored in the same JSON format as JSON Export.</source><target>Gibt die Sicherungsart an. Momentaufnahmen und Vollsicherungen verwenden das Format des JSON-Exports.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control BackupTypeField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 4191215792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Type</source><target>Backup-Typ</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control BackupTypeField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 3824302424 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description for the backup.</source><target>Gibt eine Beschreibung für das Backup an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control DescriptionField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 3824302424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control DescriptionField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 4188249081 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the filter to apply (only if Use Filter is enabled). Choose the assist-edit button to set the filter on the fields of the selected table.</source><target>Gibt den anzuwendenden Filter an (nur wenn Filter verwenden aktiviert ist).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control FilterViewField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 4188249081 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter View</source><target>Filteransicht</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control FilterViewField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 4188249081 - Method 2126772001 - NamedType 3635503699" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please select a table first.</source><target>Wählen Sie zuerst eine Tabelle aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control FilterViewField - Method OnValidate - NamedType SelectTableFirstErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 2686546651 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the table to backup.</source><target>Gibt die ID der zu sichernden Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control TableIDField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 2686546651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target>Tabellen-ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control TableIDField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 1434847637 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the table to backup.</source><target>Gibt den Namen der zu sichernden Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control TableNameField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 1434847637 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Name</source><target>Tabellenname</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control TableNameField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 1547671483 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether to backup only filtered records.</source><target>Aktivieren, um nur gefilterte Datensätze zu sichern.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control UseFilterField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1797195072 - Control 1547671483 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use Filter</source><target>Filter verwenden</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Create Table Backup - Control UseFilterField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3630295381 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Profile (All Companies)</source><target>Löschprofil (alle Mandanten)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profile Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3630295381 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source><target>Allgemein</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profile Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2625676318 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tables</source><target>Tabellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profile Lines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2625676318 - Control 3920084379 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the original table still exists and is not protected.</source><target>Gibt an, ob die ursprüngliche Tabelle noch vorhanden und nicht geschützt ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profile Lines - Control Available - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2625676318 - Control 3920084379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available</source><target>Verfügbar</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profile Lines - Control Available - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Profiles (All Companies)</source><target>Löschprofile (alle Mandanten)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 1862121591 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check all table identities and their availability in this company.</source><target>Prüft die Zuordnung und Verfügbarkeit aller Tabellen in diesem Mandanten.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action CheckProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 1862121591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validate</source><target>Prüfen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action CheckProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 1862121591 - Method 1377591017 - NamedType 3811670313" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 tables are available.</source><target>%1 Tabellen sind verfügbar.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of tables</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action CheckProfile - Method OnAction - NamedType ValidMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 614319602 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a separate copy of the selected profile.</source><target>Erstellt eine unabhängige Kopie des ausgewählten Profils.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action CopyProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 614319602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy Profile</source><target>Profil kopieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action CopyProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 3330397729 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download the selected profile without business data.</source><target>Lädt das ausgewählte Profil ohne Geschäftsdaten herunter.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action ExportProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 3330397729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export JSON</source><target>JSON exportieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action ExportProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 1623981370 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import a new profile. Existing codes are never overwritten.</source><target>Importiert ein neues Profil. Vorhandene Codes werden nie überschrieben.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action ImportProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 1623981370 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import JSON</source><target>JSON importieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action ImportProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 502015008 - Action 2082874714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profiles</source><target>Profile</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Deletion Profiles - Action ProfileActions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Deletion Profile</source><target>Neues Löschprofil</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a new code shared across companies.</source><target>Gibt einen neuen mandantenübergreifenden Code an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source><target>Code</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what this profile is used for.</source><target>Gibt den Verwendungszweck des Profils an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3379441404 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the area to generate without changing the current selection.</source><target>Gibt den zu generierenden Bereich an, ohne die aktuelle Auswahl zu ändern.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Template - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1873095549 - Control 3379441404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Standard Suggestions</source><target>Standardvorschläge</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Deletion Profile - Control Template - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Anonymization Fields</source><target>Datensatz-Anonymisierungsfelder</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1990780110 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replaces the values of all flagged fields in all records of their tables. The original values cannot be restored.</source><target>Ersetzt die Werte aller gekennzeichneten Felder in allen Datensätzen ihrer Tabellen. Die ursprünglichen Werte können nicht wiederhergestellt werden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action AnonymizeRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1990780110 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymize Records</source><target>Datensätze anonymisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action AnonymizeRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1206637924 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clears the Anonymize flag on all fields.</source><target>Entfernt das Anonymisieren-Kennzeichen bei allen Feldern.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action ClearFields - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1206637924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear Anonymize Flags</source><target>Anonymisieren-Kennzeichen entfernen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action ClearFields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1979318928 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the log of the tables whose records were deleted or anonymized with this tool.</source><target>Öffnet das Protokoll der gelöschten oder anonymisierten Tabelleninhalte.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Log - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1979318928 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log</source><target>Protokoll</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the setup for the automatic anonymization after an environment copy.</source><target>Öffnet die Einrichtung für die automatische Anonymisierung nach einer Umgebungskopie.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Setup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source><target>Einrichtung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1961721967 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Adds the name, address, contact, e-mail, phone and bank fields of customers, vendors, contacts, employees, bank accounts, addresses and sales and purchase documents and flags them for anonymization.</source><target>Fügt die Namens-, Adress-, Kontakt-, E-Mail-, Telefon- und Bankfelder von Debitoren, Kreditoren, Kontakten, Mitarbeitern, Bankkonten, Adressen sowie Verkaufs- und Einkaufsbelegen hinzu und kennzeichnet sie für die Anonymisierung.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action SuggestFields - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1961721967 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggest Fields</source><target>Felder vorschlagen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action SuggestFields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1645070397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymization</source><target>Anonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Category_Anonymization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 702053772 - Action 1541269098 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields</source><target>Felder</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Fields - Action Category_Fields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2613827218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Anonymization Setup</source><target>Einrichtung der Datensatzanonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2613827218 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source><target>Allgemein</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Anonymization Setup - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion</source><target>Datensatz-Löschung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Control 1126547218 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of records in the table.</source><target>Gibt die Anzahl der Datensätze in der Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Control NoOfRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Control 1126547218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Records</source><target>Anzahl Datensätze</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Control NoOfRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1147480664 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymize Records</source><target>Datensätze anonymisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Anonymization - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1147480664 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the list of fields to anonymize, where you can also start the anonymization run.</source><target>Öffnet die Liste der zu anonymisierenden Felder, in der Sie auch den Anonymisierungslauf starten können.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Anonymization - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1147480664 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replace names, addresses, e-mail addresses, phone numbers and bank data in a sandbox with anonymous values.</source><target>Ersetzt Namen, Adressen, E-Mail-Adressen, Telefonnummern und Bankdaten in einer Sandbox durch anonyme Werte.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Anonymization - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1147480664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymization</source><target>Anonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Anonymization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3559192433 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a profile and replace or extend the marked tables without deleting records.</source><target>Wählen Sie ein Profil aus und ersetzen oder ergänzen Sie die Markierungen, ohne Datensätze zu löschen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ApplyProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3559192433 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Profile</source><target>Profil anwenden</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ApplyProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2095919535 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checks whether records point to related records that do not exist and lists the errors per table.</source><target>Prüft Verweise auf fehlende Datensätze und zeigt Fehler je Tabelle an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action CheckTableRelations - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2095919535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Table Relations</source><target>Tabellenrelationen prüfen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action CheckTableRelations - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 666624329 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clears the Delete Records flag on all tables.</source><target>Entfernt die Löschmarkierung für alle Tabellen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ClearRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 666624329 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear Records to Delete</source><target>Löschmarkierungen entfernen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ClearRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3327007977 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletes all records of the flagged tables without running the delete triggers. A backup can be created first.</source><target>Löscht alle Datensätze markierter Tabellen ohne Löschtrigger. Eine vorherige Sicherung ist möglich.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeleteRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3327007977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Records (no trigger!)</source><target>Datensätze löschen (ohne Trigger!)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeleteRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 302250615 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletes all records of the flagged tables and runs the delete triggers. A backup can be created first.</source><target>Löscht alle Datensätze markierter Tabellen mit Löschtriggern. Eine vorherige Sicherung ist möglich.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeleteRecordsWithTrigger - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 302250615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Records (with trigger!)</source><target>Datensätze löschen (mit Trigger!)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeleteRecordsWithTrigger - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1053375980 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the log of the tables whose records were deleted or anonymized with this tool.</source><target>Öffnet das Protokoll der gelöschten oder anonymisierten Tabelleninhalte.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeletionLog - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1053375980 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion Log</source><target>Löschprotokoll</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action DeletionLog - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 232520300 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generate a new profile from standard suggestions for one area or all areas.</source><target>Erstellt ein Profil aus den Standardvorschlägen für einen oder alle Bereiche.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action GenerateProfile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 232520300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generate Profile</source><target>Profil generieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action GenerateProfile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 529433861 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Adds all tables of the environment to the list that are not protected.</source><target>Ergänzt fehlende Tabellen der Umgebung in der Liste.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action InsertUpdateTables - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 529433861 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Insert/Update Tables</source><target>Tabellen einfügen/aktualisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action InsertUpdateTables - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4213971272 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manage Table Backups</source><target>Tabellen-Backups verwalten</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageBackups - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4213971272 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the table backup management where you can view, create, restore and export/import backups.</source><target>Öffnet die Tabellen-Backup-Verwaltung, in der Sie Backups anzeigen, erstellen, wiederherstellen und exportieren/importieren können.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageBackups - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4213971272 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View, create, restore and manage backups of your table data.</source><target>Anzeigen, erstellen, wiederherstellen und verwalten Sie Backups Ihrer Tabellendaten.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageBackups - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4213971272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manage Backups</source><target>Backups verwalten</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageBackups - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2072388251 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit, copy, validate, import, export or delete shared profiles.</source><target>Gemeinsame Profile bearbeiten, kopieren, prüfen, importieren, exportieren oder löschen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageProfiles - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2072388251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manage Profiles</source><target>Profile verwalten</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ManageProfiles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4009189387 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Save all marked tables in this company as a new shared profile.</source><target>Speichert alle markierten Tabellen dieses Mandanten als neues gemeinsames Profil.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SaveSelection - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 4009189387 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Save as Profile</source><target>Als Profil speichern</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SaveSelection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3798165307 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Flags the standard tables that usually contain transaction data for deletion.</source><target>Markiert Standardtabellen mit typischen Bewegungsdaten zum Löschen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SuggestsRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3798165307 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggest Records to Delete</source><target>Datensätze zum Löschen vorschlagen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SuggestsRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1305614015 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Flags custom tables that are not covered by your license for deletion.</source><target>Markiert benutzerdefinierte Tabellen außerhalb der Lizenz.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SuggestsUnlicensedPartnerOrCustomRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1305614015 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggest Unlicensed Partner or Custom Records to Delete</source><target>Nicht lizenzierte Partner- oder eigene Datensätze vorschlagen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action SuggestsUnlicensedPartnerOrCustomRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3858155579 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replace the profile contents across all companies with the marked tables.</source><target>Ersetzt den Profilinhalt für alle Mandanten durch die markierten Tabellen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action UpdateSelection - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3858155579 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Profile</source><target>Profil aktualisieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action UpdateSelection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 3858155579 - Method 1377591017 - NamedType 3646957145" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replace all tables in profile %1 for every company with this company's selection?</source><target>Alle Tabellen im Profil %1 für alle Mandanten durch die Auswahl dieses Mandanten ersetzen?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = profile code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action UpdateSelection - Method OnAction - NamedType UpdateQst</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2549815061 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the records of the selected table.</source><target>Öffnet die Datensätze der ausgewählten Tabelle.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ViewRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2549815061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Records</source><target>Datensätze anzeigen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action ViewRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1645070397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymization</source><target>Anonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Anonymization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1935393363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup</source><target>Sicherung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 111709845 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion</source><target>Löschung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Deletion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1890235929 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profiles</source><target>Profile</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Profiles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 1718693013 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggest</source><target>Vorschlagen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Suggest - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3025933651 - Action 2726749494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tables</source><target>Tabellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion - Action Category_Tables - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2913562471 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion Log</source><target>Löschprotokoll</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3576430184 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Deletion Rel. Error</source><target>Datensatzlöschung Relationsfehler</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Record Deletion Rel. Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Backup Card</source><target>Tabellen-Backup-Karte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Control 1863961788 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Backup Information</source><target>Backup-Informationen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Control BackupInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source><target>Allgemein</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Control 1828704554 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore Information</source><target>Wiederherstellungsinformationen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Control RestoreInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Control 84074407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statistics</source><target>Statistiken</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Control Statistics - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 927252315 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export the backup data to a JSON file.</source><target>Exportieren Sie die Backup-Daten in eine JSON-Datei.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action ExportToFile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 927252315 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to File</source><target>In Datei exportieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action ExportToFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 116217714 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore records from this backup.</source><target>Stellen Sie Datensätze aus diesem Backup wieder her.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action RestoreBackup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 116217714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore Backup</source><target>Backup wiederherstellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action RestoreBackup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 2144571351 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Displays the first 1000 characters of the backup data.</source><target>Zeigt die ersten 1000 Zeichen der Sicherungsdaten an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action ViewData - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4089686920 - Action 2144571351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Backup Data</source><target>Backup-Daten anzeigen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup Card - Action ViewData - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Backups</source><target>Tabellen-Backups</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 899915134 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new backup of a table.</source><target>Erstellen Sie ein neues Backup einer Tabelle.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action CreateBackup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 899915134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Backup</source><target>Backup erstellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action CreateBackup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 653807429 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete backups older than 30 days.</source><target>Löscht Sicherungen, die älter als 30 Tage sind.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action DeleteOldBackups - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 653807429 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Old Backups</source><target>Alte Backups löschen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action DeleteOldBackups - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 653807429 - Method 1377591017 - NamedType 1752520879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This will delete %1 backup(s) older than %2 days. Continue?</source><target>%1 Sicherung(en) älter als %2 Tage löschen?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = No. of backups, %2 = Days</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action DeleteOldBackups - Method OnAction - NamedType DeleteConfirmQst</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 653807429 - Method 1377591017 - NamedType 159499448" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 backup(s) have been deleted.</source><target>%1 Backup(s) wurden gelöscht.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = No. of backups</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action DeleteOldBackups - Method OnAction - NamedType DeletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 653807429 - Method 1377591017 - NamedType 2223344557" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No backups found older than %1 days.</source><target>Keine Sicherungen älter als %1 Tage gefunden.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Days to keep</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action DeleteOldBackups - Method OnAction - NamedType NoBackupsFoundMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 927252315 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export the backup data to a JSON file.</source><target>Exportieren Sie die Backup-Daten in eine JSON-Datei.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ExportToFile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 927252315 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to File</source><target>In Datei exportieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ExportToFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 1031681391 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import backup data from a JSON file.</source><target>Importieren Sie Backup-Daten aus einer JSON-Datei.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ImportFromFile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 1031681391 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import from File</source><target>Aus Datei importieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ImportFromFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 116217714 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore records from the selected backup.</source><target>Stellen Sie Datensätze aus dem ausgewählten Backup wieder her.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action RestoreBackup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 116217714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Restore Backup</source><target>Backup wiederherstellen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action RestoreBackup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 2144571351 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Displays the first 1000 characters of the backup data.</source><target>Zeigt die ersten 1000 Zeichen der Sicherungsdaten an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ViewData - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 828941326 - Action 2144571351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Backup Data</source><target>Backup-Daten anzeigen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Backup List - Action ViewData - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1516942725 - EnumValue 3098773014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blank</source><target>Leeren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Anonymization Method - EnumValue Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1516942725 - EnumValue 1455825752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Digits</source><target>Ziffern</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Anonymization Method - EnumValue Digits - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1516942725 - EnumValue 1541011875 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>E-Mail</source><target>E-Mail</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Anonymization Method - EnumValue E-Mail - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1516942725 - EnumValue 373600069 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replacement Text</source><target>Ersatztext</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Anonymization Method - EnumValue Replacement Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 407269813 - EnumValue 1228620279 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Before Deletion</source><target>Vor Löschung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Operation Type - EnumValue Before Deletion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 407269813 - EnumValue 3156325185 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Before Modification</source><target>Vor Änderung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Operation Type - EnumValue Before Modification - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 407269813 - EnumValue 3051329064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manual Backup</source><target>Manuelles Backup</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Operation Type - EnumValue Manual Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 407269813 - EnumValue 4265431785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Scheduled Backup</source><target>Geplantes Backup</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Operation Type - EnumValue Scheduled Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1911835018 - EnumValue 1048090895 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Full Backup (JSON-based)</source><target>Vollsicherung (JSON)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Type - EnumValue Full Backup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1911835018 - EnumValue 275042416 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>JSON Export</source><target>JSON-Export</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Type - EnumValue JSON Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1911835018 - EnumValue 332201752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Snapshot (JSON-based)</source><target>Momentaufnahme (JSON)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Backup Type - EnumValue Snapshot - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3728603564 - EnumValue 2318734275 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add to Selection</source><target>Zur Auswahl hinzufügen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Apply Mode - EnumValue Add - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3728603564 - EnumValue 2320886912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replace Selection</source><target>Auswahl ersetzen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Apply Mode - EnumValue Replace - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 3703598467 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All standard suggestions</source><target>Alle Standardvorschläge</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue All - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 1972443056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CRM</source><target>CRM</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue CRM - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 17419004 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finance</source><target>Finanzwesen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Finance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 2105307182 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inventory</source><target>Lagerbestand</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Inventory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 2818324089 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job</source><target>Projekte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Job - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 124933732 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manufacturing</source><target>Fertigung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Manufacturing - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 3448339824 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Other</source><target>Sonstige</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Other - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 395510365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase</source><target>Einkauf</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Purchase - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 1406942772 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales</source><target>Verkauf</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Sales - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 2187938695 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service</source><target>Service</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Service - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3141383734 - EnumValue 1484878399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Warehouse</source><target>Logistik</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Deletion Profile Source - EnumValue Warehouse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1706390524 - EnumValue 1147480664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anonymization</source><target>Anonymisierung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Record Deletion Log Operation - EnumValue Anonymization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1706390524 - EnumValue 2414990744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletion</source><target>Löschung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Record Deletion Log Operation - EnumValue Deletion - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
