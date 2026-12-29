@@ -5,6 +5,14 @@ A powerful Business Central AL extension that enables safe bulk deletion of reco
 
 **⚠️ Important**: For illustration purposes only, without warranty. Use at your own risk. Always test in a non-production environment first.
 
+## What's new in Deletion Preview
+
+What happens if you delete posted sales shipment headers and forget the lines? In CRONUS, **Show Affected Records** found 91 lines that would lose their link to a shipment.
+
+[See the step-by-step walkthrough with screenshots](https://wbrakowski.github.io/2026/12/29/record-deletion-tool-admin-toolbox-preview-deletion/)
+
+[![Deletion Preview in CRONUS showing 16 selected tables and 375 visible records](https://wbrakowski.github.io/wp-content/uploads/2026/12/rdt-preview-wide.png)](https://wbrakowski.github.io/2026/12/29/record-deletion-tool-admin-toolbox-preview-deletion/)
+
 ## Key Features
 
 ### Preview deletion
